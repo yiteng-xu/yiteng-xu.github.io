@@ -26,7 +26,8 @@ redirect_from:
       <p class="fh-kicker">HUMAN-CENTRIC AI PORTFOLIO</p>
       <h1 class="fh-title">Yiteng Xu</h1>
       <p class="fh-subtitle">Human-Centric 3D Intelligence</p>
-      <p class="fh-lead">Researching the interface between 3D Computer Vision, Robotics, and Embodied AI. Building interactive systems where humans and intelligent machines learn together.</p>
+      <p class="fh-lead">Researching the intersection of 3D Computer Vision, Robotics, and Embodied AI—building human-centric foundation representations, cyber-physical HRI systems, and real-world Robot Use Agents (RUA).</p>
+      <a class="fh-video-jump" href="#research-video" target="_self" aria-label="Research Overview Video (4 min)"><span aria-hidden="true">▶</span> Research Overview Video (4 min)</a>
       <div class="fh-stats" aria-label="Profile summary">
         <div class="fh-stat">
           <span>Current Role</span>
@@ -185,11 +186,23 @@ redirect_from:
   </div>
 </section>
 
+<section class="fh-research-video" id="research-video" aria-labelledby="research-video-title">
+  <div class="fh-research-video__intro">
+    <p class="fh-kicker">EMBODIED AI RESEARCH SHOWCASE · 4 MIN</p>
+    <h2 id="research-video-title">Research Overview: From 3D Human Perception to Real-World Robot Use Agents</h2>
+    <p class="fh-research-video__description">A 4-minute overview of my Embodied AI research arc—covering my current real-robot Robot Use Agent (RUA) system, SIGGRAPH Asia 2025 (SymBridge), CVPR 2024 (UniPVU-Human), ICCV 2023 (HuCenLife), AAAI 2023 Oral (FusionPose), and CVPR 2026 (ReMoGen). Chinese narration with bilingual CN/EN subtitles.</p>
+  </div>
+  <video class="fh-research-video__player" controls playsinline preload="metadata" poster="/images/research_intro_poster.jpg" width="1920" height="1080" aria-label="Research Overview Video (4 min)">
+    <source src="/videos/Yiteng_Xu_Embodied_AI_Portfolio_2026.mp4" type="video/mp4">
+    <a href="/videos/Yiteng_Xu_Embodied_AI_Portfolio_2026.mp4" download>Research Overview Video (4 min)</a>
+  </video>
+</section>
+
 <section class="fh-about" aria-label="About me">
   <div class="fh-about__copy" markdown="1">
-I am a third-year Ph.D. student at the School of Information Science and Technology, [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/), advised by Prof. Yuexin Ma. Previously, I obtained my B.S. degree from ShanghaiTech University in 2023.
+I am a fourth-year Ph.D. student at the School of Information Science and Technology, [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/) (expected graduation: June 2028), advised by Prof. Yuexin Ma. Previously, I obtained my B.S. degree in Computer Science from ShanghaiTech University in 2023.
 
-My research lies at the intersection of **3D Computer Vision**, **Robotics**, and **Embodied AI**. My primary goal is to enable intelligent agents (like humanoid robots) to perceive, understand, and interact with the complex, dynamic 3D world in a human-like manner. I am particularly interested in **multi-modal sensor fusion (LiDAR-Camera)**, **3D human pose and motion understanding**, and building **human-in-the-loop systems** for bidirectional learning in human-robot interaction.
+My research lies at the intersection of **3D Computer Vision**, **Robotics**, and **Embodied AI**. I focus on enabling intelligent agents—from humanoid robots to mobile dual-arm manipulators—to perceive humans accurately, learn interactively in real-world environments, and provide natural physical assistance. I am currently seeking research and algorithm internship opportunities in **Embodied Foundation Models, Robot Use Agents (RUA), and VLA**.
   </div>
   <figure class="fh-about__photo">
     <img src="{{ site.author.avatar | relative_url }}" alt="Portrait of Yiteng Xu" loading="lazy">
@@ -750,6 +763,16 @@ My research lies at the intersection of **3D Computer Vision**, **Robotics**, an
 })();
 </script>
 
+
+<section class="fh-research-spotlight" aria-labelledby="rua-research-title">
+  <p class="fh-research-spotlight__badge">Ongoing Research · 2025.10 – Present</p>
+  <h2 id="rua-research-title">Embodied Robot Use Agent (RUA) for Open-World Motor-Skill Coaching</h2>
+  <div class="fh-research-spotlight__copy" markdown="1">
+**Motivation & Vision:** Existing AI motion coaching remains confined to disembodied screen feedback, while scripted robotic coaching relies heavily on costly motion-capture rigs and manual rules. We explore a real-world **Robot Use Agent (RUA)** paradigm that turns a low-cost, CPU-only dual-arm mobile manipulator into an embodied coach capable of seeing clearly, explaining intuitively, and demonstrating physically.
+
+**Core Contribution & Impact:** Moving beyond manual textual rubrics, our system acquires transferable coaching standards directly from raw demonstration videos and closes the physical loop across multi-view active observation, crowded-scene target disambiguation, interruptible full-duplex voice dialogue, and dual-arm physical demonstration. Validated end-to-end on real hardware at ultra-low inference cost, it opens a scalable path toward physical education, home rehabilitation, eldercare, and industrial skill mentoring.
+  </div>
+</section>
 
 # 📝 Publications {#publications}
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='/images/IDKB.png' alt="sym" width="100%"></div></div>

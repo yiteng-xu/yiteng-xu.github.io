@@ -22,7 +22,8 @@ fiddle_home: true
     <div class="fh-copy">
       <p class="fh-kicker">YITENG XU · 以人为中心的 AI 作品集</p>
       <h1 class="fh-title">以人为中心的<br>三维智能</h1>
-      <p class="fh-lead">研究 3D 计算机视觉、机器人与具身智能的交叉领域，打造人机协同学习的交互式系统。</p>
+      <p class="fh-lead">聚焦三维计算机视觉、机器人与具身智能交叉前沿，构建以人为中心的三维理解基座、虚实人机共生系统与真机具身智能体（Robot Use Agent）。</p>
+      <a class="fh-video-jump" href="#research-video" target="_self" aria-label="个人科研与真机成果介绍视频（4 分钟）"><span aria-hidden="true">▶</span> 个人科研与真机成果介绍视频（4 分钟）</a>
       <div class="fh-quick-links">
         <a href="#publications">论文</a>
         <a href="#patents">专利</a>
@@ -114,11 +115,23 @@ fiddle_home: true
   </div>
 </section>
 
+<section class="fh-research-video" id="research-video" aria-labelledby="research-video-title">
+  <div class="fh-research-video__intro">
+    <p class="fh-kicker">具身智能科研展示 · 4 分钟（中文配音 · 中英双语字幕）</p>
+    <h2 id="research-video-title">从三维人体感知到真机具身智能体（RUA）</h2>
+    <p class="fh-research-video__description">4 分钟系统呈现我的具身智能科研主线：涵盖当前在研的真机具身智能体（RUA）教练课题，以及 SIGGRAPH Asia 2025（SymBridge）、CVPR 2024（UniPVU-Human）、ICCV 2023（HuCenLife）、AAAI 2023 Oral（FusionPose）与 CVPR 2026（ReMoGen）核心成果。</p>
+  </div>
+  <video class="fh-research-video__player" controls playsinline preload="metadata" poster="/images/research_intro_poster.jpg" width="1920" height="1080" aria-label="个人科研与真机成果介绍视频（4 分钟）">
+    <source src="/videos/Yiteng_Xu_Embodied_AI_Portfolio_2026.mp4" type="video/mp4">
+    <a href="/videos/Yiteng_Xu_Embodied_AI_Portfolio_2026.mp4" download>个人科研与真机成果介绍视频（4 分钟）</a>
+  </video>
+</section>
+
 <section class="fh-about" aria-label="关于我">
   <div class="fh-about__copy" markdown="1">
-我目前是上海科技大学信息科学与技术学院博士三年级学生（导师：马越新教授）。本科毕业于上海科技大学（2023）。
+我目前是上海科技大学信息科学与技术学院计算机科学与技术博士四年级在读（五年制硕博连读，预计 2028 年 6 月毕业，师从**马月昕**教授），2023 年本科毕业于上海科技大学。
 
-我的研究方向位于 **3D 计算机视觉**、**机器人** 与 **具身智能** 的交叉点，目标是让智能体（如人形机器人）能够以类人方式感知、理解并与复杂动态的三维世界交互。我特别关注 **多模态传感器融合（LiDAR-相机）**、**三维人体姿态与运动理解**，以及面向人机交互的 **Human-in-the-Loop** 双向学习系统。
+我的研究方向位于 **三维计算机视觉**、**机器人** 与 **具身智能** 的交叉领域，致力于让双臂移动机器人与人形机器人真正看懂人、与人自然交互，并在真实物理世界中提供可靠协助。目前正在积极寻找 **具身大模型、Robot Use Agent（RUA）与 VLA 方向** 的算法/研究实习机会。
   </div>
   <figure class="fh-about__photo">
     <img src="{{ site.author.avatar | relative_url }}" alt="Portrait of Yiteng Xu" loading="lazy">
@@ -679,6 +692,16 @@ fiddle_home: true
 })();
 </script>
 
+
+<section class="fh-research-spotlight" aria-labelledby="rua-research-title">
+  <p class="fh-research-spotlight__badge">在研旗舰课题 · 2025.10 – 至今</p>
+  <h2 id="rua-research-title">面向开放场景运动技能教学的具身智能体系统（Robot Use Agent）</h2>
+  <div class="fh-research-spotlight__copy" markdown="1">
+**研究动机与愿景**：现有 AI 动作指导多停留在“屏幕看视频＋事后打分”的离身形态，传统机器人教学则重度依赖昂贵动捕设备与手工规则。本课题探索多模态大模型驱动的真机 **Robot Use Agent（RUA）** 范式，致力于让低成本、无独立 GPU 的双臂移动机器人成为真正看得清、讲得懂、能示范的具身教练。
+
+**核心创新与落地价值**：打破对人工撰写动作教材的依赖，让智能体直接从原始示范视频中习得可迁移的动作标准与纠偏能力；在物理端贯通多视角主动观察、多人干扰下的目标锁定、可随时打断的全双工自然语音交互以及双臂实体示范闭环。已在真实开放场景以极低单次推理成本完成端到端验证，面向体育教学、居家康复、银发康养陪伴与工业技能实训具备广阔的规模化落地潜力。
+  </div>
+</section>
 
 # 📝 Publications {#publications}
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='/images/IDKB.png' alt="sym" width="100%"></div></div>
