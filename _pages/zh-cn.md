@@ -20,9 +20,9 @@ fiddle_home: true
 <section class="fh-shell" aria-label="Portfolio hero">
   <div class="fh-grid">
     <div class="fh-copy">
-      <p class="fh-kicker">YITENG XU · 以人为中心的 AI 作品集</p>
-      <h1 class="fh-title">以人为中心的<br>三维智能</h1>
-      <p class="fh-lead">聚焦三维计算机视觉、机器人与具身智能交叉前沿，构建以人为中心的三维理解基座、虚实人机共生系统与真机具身智能体（Robot Use Agent）。</p>
+      <p class="fh-kicker">YITENG XU · 具身智能与三维视觉作品集</p>
+      <h1 class="fh-title">具身智能与<br>以人为中心三维视觉</h1>
+      <p class="fh-lead">上海科技大学计算机博四在读（4DV Lab），聚焦三维多模态人体感知、虚实人机共生交互与真机具身智能体（Robot Use Agent），已在人形与双臂移动机器人上完成闭环落地。</p>
       <a class="fh-video-jump" href="#research-video" target="_self" aria-label="个人科研与真机成果介绍视频（4 分钟）"><span aria-hidden="true">▶</span> 个人科研与真机成果介绍视频（4 分钟）</a>
       <div class="fh-quick-links">
         <a href="#publications">论文</a>
@@ -60,28 +60,26 @@ fiddle_home: true
   <div class="fh-marquee" aria-label="Research interests and venues">
     <div class="fh-marquee__inner">
       <div class="fh-marquee__group">
-        <span class="fh-marquee__item">3D Computer Vision</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">Robotics</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">Embodied AI</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">LiDAR-Camera Fusion</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">Human Pose &amp; Motion</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">Human-in-the-Loop</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">Point Cloud Video</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">CVPR · ICCV · ECCV</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">SIGGRAPH Asia</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">AAAI · IJCAI</span>
+        <span class="fh-marquee__item">具身智能 · Embodied AI</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">Robot Use Agent (RUA)</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">VLA · 多模态大模型</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">双臂与人形机器人真机</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">三维以人为中心视觉</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">人在环路人机交互</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">LiDAR–Camera 融合</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">动态点云视频预训练</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">SIGGRAPH Asia · CVPR · ICCV · AAAI</span>
       </div>
       <div class="fh-marquee__group" aria-hidden="true">
-        <span class="fh-marquee__item">3D Computer Vision</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">Robotics</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">Embodied AI</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">LiDAR-Camera Fusion</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">Human Pose &amp; Motion</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">Human-in-the-Loop</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">Point Cloud Video</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">CVPR · ICCV · ECCV</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">SIGGRAPH Asia</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">AAAI · IJCAI</span>
+        <span class="fh-marquee__item">具身智能 · Embodied AI</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">Robot Use Agent (RUA)</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">VLA · 多模态大模型</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">双臂与人形机器人真机</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">三维以人为中心视觉</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">人在环路人机交互</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">LiDAR–Camera 融合</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">动态点云视频预训练</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">SIGGRAPH Asia · CVPR · ICCV · AAAI</span>
       </div>
     </div>
   </div>
@@ -129,9 +127,9 @@ fiddle_home: true
 
 <section class="fh-about" aria-label="关于我">
   <div class="fh-about__copy" markdown="1">
-我目前是上海科技大学信息科学与技术学院计算机科学与技术博士四年级在读（五年制硕博连读，预计 2028 年 6 月毕业，师从**马月昕**教授），2023 年本科毕业于上海科技大学。
+我是上海科技大学信息科学与技术学院计算机科学与技术专业博士四年级在读（五年制硕博连读，预计 2028 年 6 月毕业，4DV Lab，师从**马月昕**教授），2023 年本科毕业于上海科技大学（上海市优秀毕业生）。
 
-我的研究方向位于 **三维计算机视觉**、**机器人** 与 **具身智能** 的交叉领域，致力于让双臂移动机器人与人形机器人真正看懂人、与人自然交互，并在真实物理世界中提供可靠协助。目前正在积极寻找 **具身大模型、Robot Use Agent（RUA）与 VLA 方向** 的算法/研究实习机会。
+我的研究聚焦 **具身智能**、**机器人** 与 **三维以人为中心视觉** 的交叉方向，核心目标是打通大规模三维多模态感知与真实机器人物理闭环——让人形机器人和双臂移动机器人真正看懂动态人体、自然交流并在日常场景中提供可靠协助。以独立一作/共同一作发表 **SIGGRAPH Asia、CVPR、ICCV、AAAI (Oral)** 4 篇顶会论文（另以二作发表 **CVPR 2026** 1 篇），获 **2024 年国家奖学金（Top 1%）** 及第一发明人中国发明专利 **CN120412083A**。目前关注 **具身大模型、Robot Use Agent（RUA）与 VLA 方向** 的算法/研究实习机会。
   </div>
   <figure class="fh-about__photo">
     <img src="{{ site.author.avatar | relative_url }}" alt="Portrait of Yiteng Xu" loading="lazy">
@@ -142,11 +140,11 @@ fiddle_home: true
 [**查看简历** (中文)](/assets/files/CV_Yiteng_Xu.pdf){:target="_blank"}        [**View My CV** (English)](/assets/files/CV_Yiteng_Xu_English.pdf){:target="_blank"}
 
 
-# 🔥 Milestones
+# 🔥 学术里程碑
 <div class="milestones-section" id="milestones">
-  <div class="milestones-controls" role="tablist" aria-label="Milestones view">
-    <button class="view-toggle active" role="tab" aria-selected="true" data-view="timeline">Timeline</button>
-    <button class="view-toggle" role="tab" aria-selected="false" data-view="list">List</button>
+  <div class="milestones-controls" role="tablist" aria-label="里程碑视图切换">
+    <button class="view-toggle active" role="tab" aria-selected="true" data-view="timeline">时间线</button>
+    <button class="view-toggle" role="tab" aria-selected="false" data-view="list">列表</button>
   </div>
 
   <div class="milestones-timeline" role="list">
@@ -155,13 +153,13 @@ fiddle_home: true
     <div class="milestone" role="listitem">
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
-        <div class="milestone-date">Feb 2026</div>
+        <div class="milestone-date">2026 年 2 月</div>
         <h3 class="milestone-title">CVPR 2026 · ReMoGen</h3>
-        <p class="milestone-desc">ReMoGen: Real-time Human Interaction-to-Reaction Generation via Modular Learning from Diverse Data, accepted by CVPR 2026.</p>
+        <p class="milestone-desc">第二作者。基于多源数据模块化学习的实时人际/人境交互反应动作生成框架被 CVPR 2026 录用。</p>
         <div class="milestone-tags">
-          <span class="chip chip-paper">Publication</span>
-          <a class="chip chip-link" href="https://4dvlab.github.io/project_page/remogen/" target="_blank" rel="noopener">Project</a>
-          <a class="chip chip-link" href="https://arxiv.org/abs/2604.01082" target="_blank" rel="noopener">Paper</a>
+          <span class="chip chip-paper">顶会论文</span>
+          <a class="chip chip-link" href="https://4dvlab.github.io/project_page/remogen/" target="_blank" rel="noopener">项目主页</a>
+          <a class="chip chip-link" href="https://arxiv.org/abs/2604.01082" target="_blank" rel="noopener">论文</a>
         </div>
       </div>
     </div>
@@ -169,12 +167,40 @@ fiddle_home: true
     <div class="milestone" role="listitem">
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
-        <div class="milestone-date">Sep 2025</div>
-        <h3 class="milestone-title">Siggraph Asia 2025</h3>
-        <p class="milestone-desc">SymBridge: A Human-in-the-Loop Cyber-Physical Interactive System for Adaptive Human-Robot Symbiosis.</p>
+        <div class="milestone-date">2025 年 10 月 – 至今</div>
+        <h3 class="milestone-title">在研旗舰课题 · Robot Use Agent（RUA）</h3>
+        <p class="milestone-desc">项目负责人。在无雷达双臂移动操作平台上构建端到端具身运动教学智能体，贯通主动三视角观察、多人目标消歧、全双工语音打断与纯视频动作纠偏闭环。</p>
         <div class="milestone-tags">
-          <span class="chip chip-paper">Publication</span>
-          <a class="chip chip-link" href="https://irc-vitahome.github.io/SymBridge/" target="_blank" rel="noopener">Paper</a>
+          <span class="chip chip-life">在研负责</span>
+          <a class="chip chip-link" href="#rua-research-title">课题简介</a>
+          <a class="chip chip-link" href="#research-video">演示视频</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="milestone" role="listitem">
+      <div class="milestone-dot" aria-hidden="true"></div>
+      <div class="milestone-card" tabindex="0">
+        <div class="milestone-date">2025 年 9 月</div>
+        <h3 class="milestone-title">SIGGRAPH Asia 2025 · SymBridge</h3>
+        <p class="milestone-desc">共同第一作者。面向自适应人机共生的“人在环路”AR + 激光雷达虚实交互系统（40 FPS / &lt;0.2 s 延迟），并成功部署至乐聚 Kuavo 真实人形机器人。</p>
+        <div class="milestone-tags">
+          <span class="chip chip-paper">顶会论文</span>
+          <a class="chip chip-link" href="https://irc-vitahome.github.io/SymBridge/" target="_blank" rel="noopener">项目主页</a>
+          <a class="chip chip-link" href="https://doi.org/10.1145/3757377.3763915" target="_blank" rel="noopener">ACM DOI</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="milestone" role="listitem">
+      <div class="milestone-dot" aria-hidden="true"></div>
+      <div class="milestone-card" tabindex="0">
+        <div class="milestone-date">2025 年 4 月</div>
+        <h3 class="milestone-title">中国发明专利公开 · CN120412083A</h3>
+        <p class="milestone-desc">第一发明人。《动态点云通用理解模型及多任务协同优化系统》获国家知识产权局公开。</p>
+        <div class="milestone-tags">
+          <span class="chip chip-award">发明专利</span>
+          <a class="chip chip-link" href="#patents">查看详情</a>
         </div>
       </div>
     </div>
@@ -182,11 +208,11 @@ fiddle_home: true
     <div class="milestone" role="listitem">
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
-        <div class="milestone-date">Oct 2024</div>
-        <h3 class="milestone-title">National Scholarship 国家奖学金</h3>
-        <p class="milestone-desc">Honored to receive the National Scholarship (Top 1%).</p>
+        <div class="milestone-date">2024 年 10 月</div>
+        <h3 class="milestone-title">国家奖学金（Top 1%）</h3>
+        <p class="milestone-desc">荣获教育部研究生国家奖学金。</p>
         <div class="milestone-tags">
-          <span class="chip chip-award">Award</span>
+          <span class="chip chip-award">荣誉奖项</span>
         </div>
       </div>
     </div>
@@ -194,12 +220,12 @@ fiddle_home: true
     <div class="milestone" role="listitem">
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
-        <div class="milestone-date">Feb 2024</div>
-        <h3 class="milestone-title">CVPR 2024</h3>
-        <p class="milestone-desc">UniPVU-Human: A unified framework for human-centric point cloud video understanding accepted by CVPR 2024.</p>
+        <div class="milestone-date">2024 年 2 月</div>
+        <h3 class="milestone-title">CVPR 2024 · UniPVU-Human</h3>
+        <p class="milestone-desc">独立第一作者。面向动态人体点云视频的通用自监督预训练框架，构建百万级激光雷达人体先验数据基座。</p>
         <div class="milestone-tags">
-          <span class="chip chip-paper">Publication</span>
-          <a class="chip chip-link" href="https://openaccess.thecvf.com/content/CVPR2024/html/Xu_A_Unified_Framework_for_Human-centric_Point_Cloud_Video_Understanding_CVPR_2024_paper.html" target="_blank" rel="noopener">Paper</a>
+          <span class="chip chip-paper">顶会论文</span>
+          <a class="chip chip-link" href="https://openaccess.thecvf.com/content/CVPR2024/html/Xu_A_Unified_Framework_for_Human-centric_Point_Cloud_Video_Understanding_CVPR_2024_paper.html" target="_blank" rel="noopener">论文</a>
         </div>
       </div>
     </div>
@@ -207,11 +233,11 @@ fiddle_home: true
     <div class="milestone" role="listitem">
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
-        <div class="milestone-date">Sep 2023</div>
-        <h3 class="milestone-title">Start Ph.D. Journey</h3>
-        <p class="milestone-desc">Started my Ph.D. at ShanghaiTech University.</p>
+        <div class="milestone-date">2023 年 9 月</div>
+        <h3 class="milestone-title">开启上海科技大学博士生涯</h3>
+        <p class="milestone-desc">进入信息科学与技术学院 4DV Lab 攻读计算机科学与技术博士学位（五年制硕博连读）。</p>
         <div class="milestone-tags">
-          <span class="chip chip-life">Milestone</span>
+          <span class="chip chip-life">重要节点</span>
         </div>
       </div>
     </div>
@@ -219,12 +245,13 @@ fiddle_home: true
     <div class="milestone" role="listitem">
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
-        <div class="milestone-date">Jul 2023</div>
-        <h3 class="milestone-title">ICCV 2023</h3>
-        <p class="milestone-desc">Human-centric scene understanding and the HuCenLife dataset accepted by ICCV 2023.</p>
+        <div class="milestone-date">2023 年 7 月</div>
+        <h3 class="milestone-title">ICCV 2023 · HuCenLife</h3>
+        <p class="milestone-desc">共同第一作者（第一顺位）。大尺度日常场景以人为中心三维理解数据集与基准（65,265 个人体实例、31,303 个交互物体）。</p>
         <div class="milestone-tags">
-          <span class="chip chip-paper">Publication</span>
-          <a class="chip chip-link" href="https://openaccess.thecvf.com/content/ICCV2023/html/Xu_Human-centric_Scene_Understanding_for_3D_Large-scale_Scenarios_ICCV_2023_paper.html" target="_blank" rel="noopener">Paper</a>
+          <span class="chip chip-paper">顶会论文</span>
+          <a class="chip chip-link" href="https://openaccess.thecvf.com/content/ICCV2023/html/Xu_Human-centric_Scene_Understanding_for_3D_Large-scale_Scenarios_ICCV_2023_paper.html" target="_blank" rel="noopener">论文</a>
+          <a class="chip chip-link" href="https://github.com/4DVLab/HuCenLife" target="_blank" rel="noopener">代码与数据</a>
         </div>
       </div>
     </div>
@@ -232,26 +259,29 @@ fiddle_home: true
     <div class="milestone" role="listitem">
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
-        <div class="milestone-date">Dec 2022</div>
-        <h3 class="milestone-title">AAAI 2023 (Oral)</h3>
-        <p class="milestone-desc">Weakly supervised 3D multi-person pose estimation accepted as an Oral at AAAI 2023.</p>
+        <div class="milestone-date">2022 年 12 月</div>
+        <h3 class="milestone-title">AAAI 2023 (Oral) · FusionPose</h3>
+        <p class="milestone-desc">共同第一作者。基于单目相机与单激光雷达的弱监督大尺度多人三维姿态估计（无需 3D 姿态标注），获选 Oral 报告。</p>
         <div class="milestone-tags">
-          <span class="chip chip-paper">Publication</span>
+          <span class="chip chip-paper">顶会论文</span>
           <span class="chip chip-oral">Oral</span>
-          <a class="chip chip-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/25120" target="_blank" rel="noopener">Paper</a>
+          <a class="chip chip-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/25120" target="_blank" rel="noopener">论文</a>
+          <a class="chip chip-link" href="https://github.com/4DVLab/FusionPose" target="_blank" rel="noopener">代码</a>
         </div>
       </div>
     </div>
   </div>
 
   <ul class="milestones-list" hidden>
-    <li>Feb 2026 — CVPR 2026: ReMoGen accepted</li>
-    <li>Sep 2025 — Siggraph Asia 2025: SymBridge</li>
-    <li>Oct 2024 — National Scholarship 国家奖学金(Top 1%)</li>
-    <li>Feb 2024 — CVPR 2024: UniPVU-Human accepted</li>
-    <li>Sep 2023 — Started Ph.D. at ShanghaiTech</li>
-    <li>Jul 2023 — ICCV 2023: HuCenLife accepted</li>
-    <li>Dec 2022 — AAAI 2023 Oral: Weakly supervised 3D multi-person pose estimation</li>
+    <li>2026.02 — CVPR 2026：ReMoGen 录用（第二作者）</li>
+    <li>2025.10 – 至今 — 负责在研旗舰课题 Robot Use Agent（RUA）真机具身教学系统</li>
+    <li>2025.09 — SIGGRAPH Asia 2025：SymBridge 录用（共同一作）</li>
+    <li>2025.04 — 中国发明专利 CN120412083A 公开（第一发明人）</li>
+    <li>2024.10 — 荣获国家奖学金（Top 1%）</li>
+    <li>2024.02 — CVPR 2024：UniPVU-Human 录用（独立一作）</li>
+    <li>2023.09 — 开启上海科技大学计算机博士生涯（4DV Lab）</li>
+    <li>2023.07 — ICCV 2023：HuCenLife 录用（共一第一顺位）</li>
+    <li>2022.12 — AAAI 2023 Oral：FusionPose 录用（共同一作）</li>
   </ul>
 </div>
 
@@ -503,7 +533,7 @@ fiddle_home: true
 </script>
 
 
-# 🗞️ News
+# 🗞️ 媒体与动态
 
 <div id="news" class="news-section">
   <p class="news-subtitle">互联网上与我相关的最新动态与报道</p>
@@ -694,16 +724,16 @@ fiddle_home: true
 
 
 <section class="fh-research-spotlight" aria-labelledby="rua-research-title">
-  <p class="fh-research-spotlight__badge">在研旗舰课题 · 2025.10 – 至今</p>
+  <p class="fh-research-spotlight__badge">在研旗舰课题 · 2025.10 – 至今 · 项目负责人</p>
   <h2 id="rua-research-title">面向开放场景运动技能教学的具身智能体系统（Robot Use Agent）</h2>
   <div class="fh-research-spotlight__copy" markdown="1">
-**研究动机与愿景**：现有 AI 动作指导多停留在“屏幕看视频＋事后打分”的离身形态，传统机器人教学则重度依赖昂贵动捕设备与手工规则。本课题探索多模态大模型驱动的真机 **Robot Use Agent（RUA）** 范式，致力于让低成本、无独立 GPU 的双臂移动机器人成为真正看得清、讲得懂、能示范的具身教练。
+**研究动机**：现有 AI 动作指导多停留在“屏幕看视频＋事后打分”的离身形态，传统机器人教学则高度依赖昂贵动捕设备与手工规则。本课题探索多模态大模型驱动的真机 **Robot Use Agent（RUA）** 范式，在无雷达、低成本双臂移动操作平台（AgileX Tracer + 双 Piper 机械臂 + 中央 DC1 与双腕 Orbbec 深度相机）上打造看得清、讲得懂、能示范的实体具身教练。
 
-**核心创新与落地价值**：打破对人工撰写动作教材的依赖，让智能体直接从原始示范视频中习得可迁移的动作标准与纠偏能力；在物理端贯通多视角主动观察、多人干扰下的目标锁定、可随时打断的全双工自然语音交互以及双臂实体示范闭环。已在真实开放场景以极低单次推理成本完成端到端验证，面向体育教学、居家康复、银发康养陪伴与工业技能实训具备广阔的规模化落地潜力。
+**核心能力与落地价值**：摆脱对人工撰写动作教材的依赖，让智能体通过关键帧提取与双侧运动分析直接从原始示范视频习得可迁移的动作标准与纠偏能力；在真机端完整打通**多人场景目标消歧**、**无需移动底盘的主动三视角双臂构图**、**低延迟全双工 AEC 语音打断**以及**局部峰值帧裁剪精细感知**，以极低单次推理成本完成真实开放场景闭环验证，面向体育教学、居家康复、银发康养与工业实训具备直接的规模化落地路径。
   </div>
 </section>
 
-# 📝 Publications {#publications}
+# 📝 发表论文 {#publications}
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='/images/IDKB.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -749,6 +779,19 @@ Yumeng Liu, Yaxun Yang, Youzhuo Wang, Xiaofei Wu, Jiamin Wang, **Yichen Yao**, S
 </div>
 </div> -->
 
+<div class='paper-box'><div class='paper-box-image'><a class="paper-box-link" href="https://4dvlab.github.io/project_page/remogen/" target="_blank" rel="noopener"><div class="badge">CVPR 2026</div><img src='/images/remogen/teaser-1.png' alt="ReMoGen overview" width="100%"></a></div>
+<div class='paper-box-text' markdown="1">
+
+[ReMoGen: Real-time Human Interaction-to-Reaction Generation via Modular Learning from Diverse Data](https://4dvlab.github.io/project_page/remogen/)
+
+Yaoqin Ye, **Yiteng Xu**, Qin Sun, Xinge Zhu, Yujing Sun, Yuexin Ma
+
+IEEE/CVF **CVPR**, 2026 · *第二作者* · [项目主页](https://4dvlab.github.io/project_page/remogen/) · [arXiv](https://arxiv.org/abs/2604.01082)
+
+提出面向多源交互数据的实时模块化反应动作生成框架，结合通用运动先验、独立训练的元交互模块与逐帧细化机制，覆盖人-人与人-场景实时交互生成。
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><a class="paper-box-link" href="https://irc-vitahome.github.io/SymBridge/" target="_blank" rel="noopener"><div class="badge">SIGGRAPH Asia 2025</div><img src='/images/SymBridge.png' alt="sym" width="100%"></a></div>
 <div class='paper-box-text' markdown="1">
 
@@ -756,7 +799,9 @@ Yumeng Liu, Yaxun Yang, Youzhuo Wang, Xiaofei Wu, Jiamin Wang, **Yichen Yao**, S
 
 Haoran Chen*, **Yiteng Xu\***, Yiming Ren, Yaoqin Ye, Xinran Li, Ning Ding, Yuxuan Wu, Yaoze Liu, Peishan Cong, Ziyi Wang, Bushi Liu, Yuhan Chen, Zhiyang Dou, Xiaokun Leng, Manyi Li†, Yuexin Ma†, Changhe Tu
 
-ACM SIGGRAPH Asia, 2025
+ACM **SIGGRAPH Asia**, 2025 · *共同第一作者* · [项目主页](https://irc-vitahome.github.io/SymBridge/) · [ACM DOI](https://doi.org/10.1145/3757377.3763915)
+
+融合 PICO4 Ultra AR、Ouster OS1-128 实时激光雷达动捕与自适应交互策略，实现 40 FPS / &lt;0.2 s 端到端延迟，完成 50 名受试者用户研究并部署至乐聚 Kuavo 真实人形机器人。
 </div>
 </div>
 
@@ -786,9 +831,11 @@ ACM SIGGRAPH Asia, 2025
 
 [A Unified Framework for Human-centric Point Cloud Video Understanding](https://openaccess.thecvf.com/content/CVPR2024/html/Xu_A_Unified_Framework_for_Human-centric_Point_Cloud_Video_Understanding_CVPR_2024_paper.html)
 
-**Yiteng Xu**, Kecheng Ye, Xiao Han, Yiming Ren, Xinge ZHU, Yuexin Ma
+**Yiteng Xu**, Kecheng Ye, Xiao Han, Yiming Ren, Xinge Zhu, Yuexin Ma
 
-The IEEE / CVF Computer Vision and Pattern Recognition Conference (**CVPR**), 2024
+IEEE/CVF **CVPR**, 2024 · *独立第一作者* · [论文](https://openaccess.thecvf.com/content/CVPR2024/html/Xu_A_Unified_Framework_for_Human-centric_Point_Cloud_Video_Understanding_CVPR_2024_paper.html)
+
+提出 UniPVU-Human 动态人体点云视频统一自监督预训练框架，构建百万级激光雷达人体先验数据基座（100 万实例 / 237.8 万帧），在 HuCenLife 与 LIPD 刷新 SOTA 且微调参数减少超 81%（22.48M）。
 </div>
 </div>
 
@@ -799,42 +846,43 @@ The IEEE / CVF Computer Vision and Pattern Recognition Conference (**CVPR**), 20
 
 **Yiteng Xu\***, Peishan Cong\*, Yichen Yao\*, Runnan Chen, Yuenan Hou, Xinge Zhu, Xuming He, Jingyi Yu, Yuexin Ma
 
-In IEEE/CVF International Conference on Computer Vision (**ICCV**), 2023
+IEEE/CVF **ICCV**, 2023 · *共同第一作者（第一顺位）* · [论文](https://openaccess.thecvf.com/content/ICCV2023/html/Xu_Human-centric_Scene_Understanding_for_3D_Large-scale_Scenarios_ICCV_2023_paper.html) · [代码与数据](https://github.com/4DVLab/HuCenLife)
+
+构建开源大尺度日常场景多人-物体交互三维基准 HuCenLife（128 线激光雷达 + 6 路相机，32 个真实场景，65,265 个人体实例、31,303 个交互物体），并提出 HHOI 与 ENFI 交互感知模块。
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><a class="paper-box-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/25120" target="_blank" rel="noopener"><div class="badge">AAAI 2023</div><img src='/images/fusionpose.png' alt="sym" width="100%"></a></div>
+<div class='paper-box'><div class='paper-box-image'><a class="paper-box-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/25120" target="_blank" rel="noopener"><div class="badge">AAAI 2023 · Oral</div><img src='/images/fusionpose.png' alt="sym" width="100%"></a></div>
 <div class='paper-box-text' markdown="1">
 
 [Weakly Supervised 3D Multi-person Pose Estimation for Large-scale Scenes based on Monocular Camera and Single LiDAR](https://ojs.aaai.org/index.php/AAAI/article/view/25120)
 
 Peishan Cong\*, **Yiteng Xu\***, Yiming Ren, Juze Zhang, Lan Xu, Jingya Wang, Jingyi Yu, Yuexin Ma
 
-Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
+**AAAI**（Oral 报告）, 2023 · *共同第一作者* · [论文](https://ojs.aaai.org/index.php/AAAI/article/view/25120) · [代码](https://github.com/4DVLab/FusionPose)
+
+提出 IPAFusion 跨模态注意力融合与 LiCamPose 基准，无需 3D 姿态标注即可完成大尺度多人三维姿态估计，即使随机遮挡 60% 点云仍保持强鲁棒性。
 </div>
 </div>
 
-# 📜 Patents {#patents}
+# 📜 发明专利 {#patents}
 
 <div class='paper-box patent-box'>
   <div class='paper-box-image'>
     <div>
-      <div class="badge">Patent 2025</div>
+      <div class="badge">发明专利 2025</div>
       <img src='/assets/files/Patents.jpg' alt='Patent front page' width='100%'>
     </div>
   </div>
   <div class='paper-box-text'>
-    <h3 style="margin: 0 0 .4rem 0;"><a href="http://epub.cnipa.gov.cn/patent/CN120412083A" target="_blank" rel="noopener">General-purpose Dynamic Point Cloud Understanding Model and Multi-task Collaborative Optimization System</a></h3>
+    <h3 style="margin: 0 0 .4rem 0;"><a href="http://epub.cnipa.gov.cn/patent/CN120412083A" target="_blank" rel="noopener">动态点云通用理解模型及多任务协同优化系统</a></h3>
     <div class="patent-meta">
-      <div class="pm"><strong>Publication No.</strong><span>CN120412083A</span></div>
-      <!-- <div class="pm"><strong>Application No.</strong><span>2025104473784</span></div> -->
-      <!-- <div class="pm"><strong>Type</strong><span>Invention patent application</span></div> -->
-      <!-- <div class="pm"><strong>Assignee</strong><span>ShanghaiTech University</span></div> -->
-      <!-- <div class="pm"><strong>Inventors</strong><span>Yiteng Xu; Yuexin Ma</span></div> -->
-      <!-- <div class="pm"><strong>IPC</strong><span>G06V40/20; G06V20/64; G06V20/70; G06V10/26; G06V10/44; G06V10/52; G06V10/54; G06V10/80; G06V10/82; G06N3/0455</span></div> -->
+      <div class="pm"><strong>公开号</strong><span>CN120412083A（2025 年 4 月公开）</span></div>
+      <div class="pm"><strong>发明人</strong><span><strong>许艺腾（第一发明人）</strong>、马月昕</span></div>
+      <div class="pm"><strong>类型与权属</strong><span>中国发明专利 · 上海科技大学</span></div>
     </div>
     <p class="patent-abstract">
-      This invention discloses a general-purpose dynamic point cloud understanding model with a multi-task collaborative optimization system featuring a human-knowledge branch and a local-detail branch. It advances multi-level feature fusion for 3D human point clouds, optimizes dynamic temporal sequence modeling, and improves cross-task generalization. Applicable to intelligent surveillance, VR/AR, human–robot interaction, autonomous driving, and sports analytics, providing core algorithms for real-time, precise understanding of human behavior and state.
+      提出一种融合人体先验知识分支与局部细节分支的动态点云通用理解模型及多任务协同优化系统，显著提升三维人体点云的多层级特征融合能力、动态时序建模效果与跨任务泛化性能，适用于人机交互、具身智能、VR/AR、自动驾驶及运动分析等场景。
     </p>
     
   </div>
@@ -915,172 +963,171 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
 }
 </style>
 
-# 🛠️ Technical Skills & Expertise
+# 🛠️ 技能与工程栈
 
-<div id="skills" class="skills-section" aria-label="Technical Skills & Expertise">
+<div id="skills" class="skills-section" aria-label="技能与工程栈">
   <div class="skills-aurora" aria-hidden="true"></div>
 
   <div class="skills-header">
     <div class="skills-title-wrap">
-      <span class="skills-kicker">Designed for curiosity</span>
-      <h3 class="skills-title">Interactive Skills Studio</h3>
+      <span class="skills-kicker">全栈科研与真机工程</span>
+      <h3 class="skills-title">核心能力矩阵</h3>
     </div>
-    <div class="skills-modes" role="tablist" aria-label="Skills view selector">
-      <button class="skills-mode active" role="tab" aria-selected="true" data-mode="gallery">Gallery</button>
-      <button class="skills-mode" role="tab" aria-selected="false" data-mode="constellation">Constellation</button>
+    <div class="skills-modes" role="tablist" aria-label="技能视图切换">
+      <button class="skills-mode active" role="tab" aria-selected="true" data-mode="gallery">卡片视图</button>
+      <button class="skills-mode" role="tab" aria-selected="false" data-mode="constellation">星图视图</button>
     </div>
   </div>
 
   <div class="skills-grid" data-view="gallery">
-    <section class="skills-rings" aria-label="Core proficiencies" role="list">
-      <div class="ring" role="listitem" aria-label="Python — Expert" data-percent="95" style="--p: 0">
+    <section class="skills-rings" aria-label="核心能力" role="list">
+      <div class="ring" role="listitem" aria-label="具身智能与 RUA" data-percent="95" style="--p: 0">
         <div class="ring-arc"></div>
         <div class="ring-core">
-          <span class="ring-label">Python</span>
-          <span class="ring-note">Expert</span>
+          <span class="ring-label">具身智能</span>
+          <span class="ring-note">RUA · HRI</span>
         </div>
       </div>
-      <div class="ring" role="listitem" aria-label="PyTorch — Expert" data-percent="92" style="--p: 0">
+      <div class="ring" role="listitem" aria-label="三维视觉" data-percent="95" style="--p: 0">
+        <div class="ring-arc"></div>
+        <div class="ring-core">
+          <span class="ring-label">3D 视觉</span>
+          <span class="ring-note">点云预训练</span>
+        </div>
+      </div>
+      <div class="ring" role="listitem" aria-label="Python 与 PyTorch" data-percent="94" style="--p: 0">
         <div class="ring-arc"></div>
         <div class="ring-core">
           <span class="ring-label">PyTorch</span>
-          <span class="ring-note">Expert</span>
+          <span class="ring-note">Python</span>
         </div>
       </div>
-      <div class="ring" role="listitem" aria-label="3D Computer Vision — Expert" data-percent="93" style="--p: 0">
+      <div class="ring" role="listitem" aria-label="多模态大模型与 VLA" data-percent="90" style="--p: 0">
         <div class="ring-arc"></div>
         <div class="ring-core">
-          <span class="ring-label">3D CV</span>
-          <span class="ring-note">Expert</span>
+          <span class="ring-label">MLLM · VLA</span>
+          <span class="ring-note">视觉推理</span>
         </div>
       </div>
-      <div class="ring" role="listitem" aria-label="LiDAR–Camera Fusion — Advanced" data-percent="88" style="--p: 0">
+      <div class="ring" role="listitem" aria-label="真机系统与 ROS" data-percent="90" style="--p: 0">
         <div class="ring-arc"></div>
         <div class="ring-core">
-          <span class="ring-label">LiDAR × Cam</span>
-          <span class="ring-note">Advanced</span>
+          <span class="ring-label">真机部署</span>
+          <span class="ring-note">双臂 · ROS</span>
         </div>
       </div>
-      <div class="ring" role="listitem" aria-label="Linux & DevOps — Advanced" data-percent="90" style="--p: 0">
+      <div class="ring" role="listitem" aria-label="人体运动建模" data-percent="88" style="--p: 0">
         <div class="ring-arc"></div>
         <div class="ring-core">
-          <span class="ring-label">Linux · DevOps</span>
-          <span class="ring-note">Advanced</span>
-        </div>
-      </div>
-      <div class="ring" role="listitem" aria-label="Parametric Human Modeling — Advanced" data-percent="85" style="--p: 0">
-        <div class="ring-arc"></div>
-        <div class="ring-core">
-          <span class="ring-label">SMPL/SMPL-X</span>
-          <span class="ring-note">Advanced</span>
+          <span class="ring-label">SMPL-X</span>
+          <span class="ring-note">动作 · AR</span>
         </div>
       </div>
     </section>
 
-    <section class="skills-cards" aria-label="Skill categories">
+    <section class="skills-cards" aria-label="能力分类">
       <article class="skill-card" tabindex="0">
         <div class="card-accent"></div>
         <header class="card-head">
-          <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 5h8v6H3zM13 5h8v4h-8zM3 13h8v6H3zM13 11h8v8h-8z" stroke="currentColor" stroke-width="1.5"/></svg>
-          <h4 class="card-title">Programming & Frameworks</h4>
+          <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l3 6 6 .9-4.5 4.2 1.2 6.9L12 17l-5.7 4 1.2-6.9L3 9.9 9 9z" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h4 class="card-title">具身智能与大模型</h4>
         </header>
         <div class="card-body">
           <div class="chip-row">
-            <span class="skill-chip chip-hot">Python</span>
-            <span class="skill-chip chip-hot">PyTorch</span>
-            <span class="skill-chip">Bash</span>
-            <span class="skill-chip">NumPy</span>
-            <span class="skill-chip">Pandas</span>
-            <span class="skill-chip">SciPy</span>
-            <span class="skill-chip">Scikit-learn</span>
-            <span class="skill-chip">Matplotlib</span>
+            <span class="skill-chip chip-hot">Robot Use Agent (RUA)</span>
+            <span class="skill-chip chip-hot">多模态 VLM</span>
+            <span class="skill-chip chip-hot">VLA</span>
+            <span class="skill-chip">人在环路 (HITL)</span>
+            <span class="skill-chip">运动生成与重定向</span>
+            <span class="skill-chip">SMPL / SMPL-X</span>
+            <span class="skill-chip">全双工语音交互 (AEC)</span>
           </div>
           <div class="card-more" hidden>
             <ul class="mini-list">
-              <li>Algorithm design & model implementation</li>
-              <li>Large-scale data processing & analysis</li>
-              <li>Reproducible training pipelines</li>
+              <li>多模态大模型视觉推理与工具闭环控制</li>
+              <li>无手工教材的纯视频动作理解与纠偏</li>
+              <li>实时人机共生交互与多模态行为生成</li>
             </ul>
           </div>
         </div>
-        <button class="card-toggle" aria-expanded="false" aria-controls="pf-more">More</button>
+        <button class="card-toggle" aria-expanded="false" aria-controls="pf-more">展开</button>
       </article>
 
       <article class="skill-card" tabindex="0">
         <div class="card-accent"></div>
         <header class="card-head">
-          <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l3 6 6 .9-4.5 4.2 1.2 6.9L12 17l-5.7 4 1.2-6.9L3 9.9 9 9z" stroke="currentColor" stroke-width="1.5"/></svg>
-          <h4 class="card-title">Domain & Toolchain</h4>
+          <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 5h8v6H3zM13 5h8v4h-8zM3 13h8v6H3zM13 11h8v8h-8z" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h4 class="card-title">三维感知与真机硬件</h4>
         </header>
         <div class="card-body">
           <div class="chip-row">
-            <span class="skill-chip chip-hot">3D Computer Vision</span>
-            <span class="skill-chip">SMPL/SMPL-X</span>
-            <span class="skill-chip">Open3D</span>
-            <span class="skill-chip">PCL</span>
-            <span class="skill-chip">MeshLab</span>
-            <span class="skill-chip">LiDAR–Camera Fusion</span>
-            <span class="skill-chip">Human Motion</span>
+            <span class="skill-chip chip-hot">三维计算机视觉</span>
+            <span class="skill-chip chip-hot">动态点云视频</span>
+            <span class="skill-chip">LiDAR–Camera 融合</span>
+            <span class="skill-chip">双臂移动操作机器人</span>
+            <span class="skill-chip">人形部署 (Kuavo / H1)</span>
+            <span class="skill-chip">PICO4 Ultra AR</span>
+            <span class="skill-chip">Orbbec · Ouster 128</span>
           </div>
           <div class="card-more" hidden>
             <ul class="mini-list">
-              <li>Human-centric scene understanding</li>
-              <li>Motion capture, mesh recovery & interaction</li>
-              <li>Multi-human↔Multi-robot interaction modeling</li>
+              <li>AgileX Tracer + 双 Piper 机械臂主动三视角构图</li>
+              <li>多人场景目标消歧与旁观者鲁棒过滤</li>
+              <li>点云自监督预训练、三维分割与姿态估计</li>
             </ul>
           </div>
         </div>
-        <button class="card-toggle" aria-expanded="false" aria-controls="dt-more">More</button>
+        <button class="card-toggle" aria-expanded="false" aria-controls="dt-more">展开</button>
       </article>
 
       <article class="skill-card" tabindex="0">
         <div class="card-accent"></div>
         <header class="card-head">
           <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.5"/></svg>
-          <h4 class="card-title">Systems & Methods</h4>
+          <h4 class="card-title">开发工程与科研工具</h4>
         </header>
         <div class="card-body">
           <div class="chip-row">
+            <span class="skill-chip chip-hot">Python</span>
+            <span class="skill-chip chip-hot">PyTorch</span>
+            <span class="skill-chip">ROS / ROS2</span>
+            <span class="skill-chip">Open3D / PCL / PyTorch3D</span>
             <span class="skill-chip">Linux</span>
-            <span class="skill-chip">Git / GitHub</span>
-            <span class="skill-chip">Slurm</span>
             <span class="skill-chip">Docker</span>
-            <span class="skill-chip">LaTeX</span>
-            <span class="skill-chip">Draw.io</span>
-            <span class="skill-chip">Human-in-the-Loop</span>
-            <span class="skill-chip">Wizard of Oz</span>
+            <span class="skill-chip">Slurm</span>
+            <span class="skill-chip">Git · LaTeX</span>
           </div>
           <div class="card-more" hidden>
             <ul class="mini-list">
-              <li>Cluster scheduling & experiment orchestration</li>
-              <li>High-quality documentation & diagrams</li>
-              <li>Rigorous user study design</li>
+              <li>集群多卡训练编排与端到端真机系统集成</li>
+              <li>低延迟 WebRTC 音视频流与多传感器同步</li>
+              <li>大尺度数据集采集与真实用户实验设计</li>
             </ul>
           </div>
         </div>
-        <button class="card-toggle" aria-expanded="false" aria-controls="sm-more">More</button>
+        <button class="card-toggle" aria-expanded="false" aria-controls="sm-more">展开</button>
       </article>
     </section>
   </div>
 
   <div class="skills-constellation" hidden aria-live="polite">
     <div class="float-chips">
-      <span class="float-chip fc-1">3D Computer Vision</span>
-      <span class="float-chip fc-2">Robotics</span>
-      <span class="float-chip fc-3">Embodied AI</span>
-      <span class="float-chip fc-4">Human–Robot Interaction</span>
-      <span class="float-chip fc-5">LiDAR · Camera</span>
-      <span class="float-chip fc-6">SMPL / SMPL-X</span>
-      <span class="float-chip fc-7">Open3D</span>
-      <span class="float-chip fc-8">PCL</span>
-      <span class="float-chip fc-9">Docker</span>
-      <span class="float-chip fc-10">Linux</span>
-      <span class="float-chip fc-11">PyTorch</span>
-      <span class="float-chip fc-12">Motion Capture</span>
-      <span class="float-chip fc-13">Generative Models</span>
-      <span class="float-chip fc-14">Point Clouds</span>
-      <span class="float-chip fc-15">Pose Estimation</span>
-      <span class="float-chip fc-16">Human-in-the-Loop</span>
+      <span class="float-chip fc-1">Robot Use Agent (RUA)</span>
+      <span class="float-chip fc-2">具身智能</span>
+      <span class="float-chip fc-3">VLA</span>
+      <span class="float-chip fc-4">多模态大模型</span>
+      <span class="float-chip fc-5">三维计算机视觉</span>
+      <span class="float-chip fc-6">人机交互 (HRI)</span>
+      <span class="float-chip fc-7">双臂移动操作</span>
+      <span class="float-chip fc-8">人形机器人真机</span>
+      <span class="float-chip fc-9">全双工语音 (AEC)</span>
+      <span class="float-chip fc-10">ROS / ROS2</span>
+      <span class="float-chip fc-11">LiDAR–Camera 融合</span>
+      <span class="float-chip fc-12">点云视频预训练</span>
+      <span class="float-chip fc-13">SMPL / SMPL-X</span>
+      <span class="float-chip fc-14">PyTorch · Open3D · PCL</span>
+      <span class="float-chip fc-15">人在环路 (HITL)</span>
+      <span class="float-chip fc-16">主动多视角感知</span>
     </div>
   </div>
 </div>
@@ -1277,57 +1324,57 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
 <!-- # 🎖 Honors and Awards -->
 
 
-<div id="awards" class="awards-section" aria-label="Honors and Awards">
+<div id="awards" class="awards-section" aria-label="荣誉奖项">
   <div class="awards-head">
     <h2 class="awards-title">
       <img src="/images/trophy.svg" alt="trophy" width="32" height="32" class="awards-ico" />
-      Honors and Awards
+      荣誉奖项
     </h2>
-    <div class="awards-views" role="tablist" aria-label="Awards view selector">
-      <button class="awards-toggle active" role="tab" aria-selected="true" data-view="stairs">Stairs</button>
-      <button class="awards-toggle" role="tab" aria-selected="false" data-view="curve">Curve</button>
-      <button class="awards-toggle" role="tab" aria-selected="false" data-view="list">List</button>
+    <div class="awards-views" role="tablist" aria-label="荣誉视图切换">
+      <button class="awards-toggle active" role="tab" aria-selected="true" data-view="stairs">阶梯视图</button>
+      <button class="awards-toggle" role="tab" aria-selected="false" data-view="curve">成长曲线</button>
+      <button class="awards-toggle" role="tab" aria-selected="false" data-view="list">列表</button>
     </div>
   </div>
 
   <!-- 柱形台阶视图（明显的 1-5 级台阶） -->
   <div class="awards-stairs" role="list" aria-label="Awards as ascending bars">
     <!-- lvl=1 最低台阶 -->
-    <a class="step" role="listitem" style="--lvl:1" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1964643670370074625" target="_blank" rel="noopener" tabindex="0" aria-label="Third Prize — 2024">
+    <a class="step" role="listitem" style="--lvl:1" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1964643670370074625" target="_blank" rel="noopener" tabindex="0" aria-label="创新创业大赛三等奖 — 2024">
       <div class="step-label">
-        <div class="step-title">Third Prize</div>
-        <div class="step-sub">The 6th ShanghaiTech Innovation & Entrepreneurship · 2024</div>
+        <div class="step-title">三等奖</div>
+        <div class="step-sub">上海科技大学第六届创新创业大赛 · 2024</div>
       </div>
     </a>
 
     <!-- lvl=2 -->
-    <a class="step" role="listitem" style="--lvl:2" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1963541292048760833" target="_blank" rel="noopener" tabindex="0" aria-label="Merit Student & Outstanding Student Leader — 2020–2024">
+    <a class="step" role="listitem" style="--lvl:2" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1963541292048760833" target="_blank" rel="noopener" tabindex="0" aria-label="三好学生与优秀学生干部 — 2020–2024">
       <div class="step-label">
-        <div class="step-title">Merit Student & Outstanding Student Leader</div>
-        <div class="step-sub">ShanghaiTech University · 2020–2024</div>
+        <div class="step-title">三好学生 · 优秀学生干部</div>
+        <div class="step-sub">上海科技大学 · 2020–2024</div>
       </div>
     </a>
 
     <!-- lvl=3 -->
-    <a class="step" role="listitem" style="--lvl:3" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1963545413367676929" target="_blank" rel="noopener" tabindex="0" aria-label="Shanghai Outstanding Graduate — 2023">
+    <a class="step" role="listitem" style="--lvl:3" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1963545413367676929" target="_blank" rel="noopener" tabindex="0" aria-label="上海市优秀毕业生 — 2023">
       <div class="step-label">
-        <div class="step-title">Shanghai Outstanding Graduate</div>
+        <div class="step-title">上海市优秀毕业生</div>
         <div class="step-sub">2023</div>
       </div>
     </a>
 
     <!-- lvl=4 -->
-    <a class="step" role="listitem" style="--lvl:4" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1964644453601820674" target="_blank" rel="noopener" tabindex="0" aria-label="National Second Prize — 2020">
+    <a class="step" role="listitem" style="--lvl:4" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1964644453601820674" target="_blank" rel="noopener" tabindex="0" aria-label="全国大学生机器人大赛全国二等奖 — 2020">
       <div class="step-label">
-        <div class="step-title">National Second Prize</div>
-        <div class="step-sub">The National Robotics Competition · 2020</div>
+        <div class="step-title">全国二等奖</div>
+        <div class="step-sub">第十九届全国大学生机器人大赛 · 2020</div>
       </div>
     </a>
 
     <!-- lvl=5 最高台阶 -->
-    <a class="step top" role="listitem" style="--lvl:5" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1965322313916268546" target="_blank" rel="noopener" tabindex="0" aria-label="National Scholarship (Top 1%) — 2024">
+    <a class="step top" role="listitem" style="--lvl:5" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1965322313916268546" target="_blank" rel="noopener" tabindex="0" aria-label="国家奖学金（Top 1%） — 2024">
       <div class="step-label">
-        <div class="step-title">National Scholarship</div>
+        <div class="step-title">国家奖学金</div>
         <div class="step-sub">Top 1% · 2024</div>
       </div>
     </a>
@@ -1354,31 +1401,31 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
     <div class="curve-nodes">
       <a class="node" style="--x:8%; --y:78%" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1964643670370074625" target="_blank" rel="noopener" tabindex="0">
         <div class="node-card">
-          <div class="node-title">Third Prize</div>
-          <div class="node-sub">The 6th ShanghaiTech Innovation & Entrepreneurship · 2024</div>
+          <div class="node-title">三等奖</div>
+          <div class="node-sub">上海科技大学第六届创新创业大赛 · 2024</div>
         </div>
       </a>
       <a class="node" style="--x:28%; --y:62%" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1963541292048760833" target="_blank" rel="noopener" tabindex="0">
         <div class="node-card">
-          <div class="node-title">Merit Student & Outstanding Student Leader</div>
-          <div class="node-sub">ShanghaiTech University · 2020–2024</div>
+          <div class="node-title">三好学生 · 优秀学生干部</div>
+          <div class="node-sub">上海科技大学 · 2020–2024</div>
         </div>
       </a>
       <a class="node" style="--x:48%; --y:48%" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1963545413367676929" target="_blank" rel="noopener" tabindex="0">
         <div class="node-card">
-          <div class="node-title">Shanghai Outstanding Graduate</div>
+          <div class="node-title">上海市优秀毕业生</div>
           <div class="node-sub">2023</div>
         </div>
       </a>
       <a class="node" style="--x:68%; --y:30%" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1964644453601820674" target="_blank" rel="noopener" tabindex="0">
         <div class="node-card">
-          <div class="node-title">National Second Prize</div>
-          <div class="node-sub">The National Robotics Competition · 2020</div>
+          <div class="node-title">全国二等奖</div>
+          <div class="node-sub">第十九届全国大学生机器人大赛 · 2020</div>
         </div>
       </a>
       <a class="node top" style="--x:88%; --y:18%" href="https://kms.shanghaitech.edu.cn/itemDetail?id=1965322313916268546" target="_blank" rel="noopener" tabindex="0">
         <div class="node-card">
-          <div class="node-title">National Scholarship</div>
+          <div class="node-title">国家奖学金</div>
           <div class="node-sub">Top 1% · 2024</div>
         </div>
       </a>
@@ -1387,11 +1434,11 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
 
   <!-- 无障碍/降级列表视图（默认隐藏） -->
   <ul class="awards-list" hidden>
-    <li><a href="https://kms.shanghaitech.edu.cn/itemDetail?id=1965322313916268546" target="_blank" rel="noopener"><strong>National Scholarship</strong></a> (Top 1%), 2024</li>
-    <li><a href="https://kms.shanghaitech.edu.cn/itemDetail?id=1964644453601820674" target="_blank" rel="noopener"><strong>National Second Prize</strong></a>, The National Robotics Competition, 2020</li>
-    <li><a href="https://kms.shanghaitech.edu.cn/itemDetail?id=1963545413367676929" target="_blank" rel="noopener"><strong>Shanghai Outstanding Graduate</strong></a>, 2023</li>
-    <li><a href="https://kms.shanghaitech.edu.cn/itemDetail?id=1963541292048760833" target="_blank" rel="noopener"><strong>Merit Student & Outstanding Student Leader</strong></a>, ShanghaiTech University, 2020 & 2021 & 2022 & 2023 & 2024</li>
-    <li><a href="https://kms.shanghaitech.edu.cn/itemDetail?id=1964643670370074625" target="_blank" rel="noopener"><strong>Third Prize</strong></a>, The 6th ShanghaiTech Innovation and Entrepreneurship Competition, 2024</li>
+    <li><a href="https://kms.shanghaitech.edu.cn/itemDetail?id=1965322313916268546" target="_blank" rel="noopener"><strong>国家奖学金</strong></a>（Top 1%），2024</li>
+    <li><a href="https://kms.shanghaitech.edu.cn/itemDetail?id=1964644453601820674" target="_blank" rel="noopener"><strong>第十九届全国大学生机器人大赛 全国二等奖</strong></a>，2020</li>
+    <li><a href="https://kms.shanghaitech.edu.cn/itemDetail?id=1963545413367676929" target="_blank" rel="noopener"><strong>上海市优秀毕业生</strong></a>，2023</li>
+    <li><a href="https://kms.shanghaitech.edu.cn/itemDetail?id=1963541292048760833" target="_blank" rel="noopener"><strong>上海科技大学三好学生、优秀学生干部</strong></a>，2020–2024</li>
+    <li><a href="https://kms.shanghaitech.edu.cn/itemDetail?id=1964643670370074625" target="_blank" rel="noopener"><strong>上海科技大学第六届创新创业大赛 三等奖</strong></a>，2024</li>
   </ul>
 </div>
 
@@ -1562,20 +1609,28 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
 })();
 </script>
 
-# 📖 Educations {#educations}
+# 📖 教育背景 {#educations}
 
--   **Ph.D. in Computer Science and Technology** (2023 - Present)
-    -   *ShanghaiTech University, Shanghai, China*
--   **B.S. in Computer Science and Technology** (2019 - 2023)
-    -   *ShanghaiTech University, Shanghai, China*
+-   **上海科技大学 · 计算机科学与技术（博士，五年制硕博连读四年级）**（2023.09 – 2028.06 预计）
+    -   *信息科学与技术学院 · 4DV Lab（导师：马月昕教授），上海*
+-   **上海科技大学 · 计算机科学与技术（工学学士）**（2019.09 – 2023.06）
+    -   *信息科学与技术学院 · 上海市优秀毕业生，上海*
 
-# 🎯 Skill Points
+# 🎯 技能标签
 
 <div id="skill-points" class="skill-points">
-  <div class="sp-chips" role="list" aria-label="Skill Points">
+  <div class="sp-chips" role="list" aria-label="技能标签">
+    <span class="sp-chip" role="listitem">Embodied AI</span>
+    <span class="sp-chip" role="listitem">Robot Use Agents (RUA)</span>
+    <span class="sp-chip" role="listitem">Vision-Language-Action (VLA)</span>
+    <span class="sp-chip" role="listitem">Multimodal Large Language Models</span>
+    <span class="sp-chip" role="listitem">Mobile Dual-Arm Manipulation</span>
+    <span class="sp-chip" role="listitem">Full-Duplex Voice Interaction (WebRTC AEC)</span>
+    <span class="sp-chip" role="listitem">Active Multi-View Perception</span>
+    <span class="sp-chip" role="listitem">Multi-Person Target Disambiguation</span>
+    <span class="sp-chip" role="listitem">ROS / ROS2</span>
     <span class="sp-chip" role="listitem">3D Computer Vision</span>
     <span class="sp-chip" role="listitem">Robotics</span>
-    <span class="sp-chip" role="listitem">Embodied AI</span>
     <span class="sp-chip" role="listitem">Human-Robot Interaction (HRI)</span>
     <span class="sp-chip" role="listitem">3D Perception</span>
     <span class="sp-chip" role="listitem">Human-centric Scene Understanding</span>

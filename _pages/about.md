@@ -23,23 +23,23 @@ redirect_from:
 <section class="fh-shell fh-shell--wide" aria-label="Portfolio hero">
   <div class="fh-dashboard">
     <div class="fh-intro">
-      <p class="fh-kicker">HUMAN-CENTRIC AI PORTFOLIO</p>
+      <p class="fh-kicker">EMBODIED AI &amp; 3D VISION PORTFOLIO</p>
       <h1 class="fh-title">Yiteng Xu</h1>
-      <p class="fh-subtitle">Human-Centric 3D Intelligence</p>
-      <p class="fh-lead">Researching the intersection of 3D Computer Vision, Robotics, and Embodied AI—building human-centric foundation representations, cyber-physical HRI systems, and real-world Robot Use Agents (RUA).</p>
+      <p class="fh-subtitle">Embodied AI · Robot Use Agents · 3D Vision</p>
+      <p class="fh-lead">Fourth-year CS Ph.D. candidate at ShanghaiTech University (4DV Lab). I build human-centric 3D perception models, cyber-physical human–robot interaction systems, and real-world Robot Use Agents (RUA) deployed on humanoid and mobile dual-arm robots.</p>
       <a class="fh-video-jump" href="#research-video" target="_self" aria-label="Research Overview Video (4 min)"><span aria-hidden="true">▶</span> Research Overview Video (4 min)</a>
       <div class="fh-stats" aria-label="Profile summary">
         <div class="fh-stat">
           <span>Current Role</span>
-          <strong>Ph.D. Student</strong>
+          <strong>Ph.D. Candidate (4th Yr)</strong>
         </div>
         <div class="fh-stat">
           <span>Affiliation</span>
-          <strong>ShanghaiTech</strong>
+          <strong>ShanghaiTech · 4DV Lab</strong>
         </div>
         <div class="fh-stat">
           <span>Core Theme</span>
-          <strong>3D Human Understanding</strong>
+          <strong>Embodied AI &amp; 3D Vision</strong>
         </div>
       </div>
       <div class="fh-quick-links fh-quick-links--primary">
@@ -70,33 +70,33 @@ redirect_from:
       <div class="fh-map-grid">
         <a class="fh-map-tile" href="#about-me" style="--tile-accent:#145d56; --tile-soft:rgba(20,93,86,.13);">
           <span>Research Profile</span>
-          <strong>About and Research</strong>
-          <p>3D Computer Vision, Robotics, Embodied AI, LiDAR-Camera Fusion, and human motion understanding.</p>
+          <strong>About &amp; Ongoing RUA</strong>
+          <p>Embodied AI, Robot Use Agents (RUA), Human–Robot Interaction, and human-centric 3D perception.</p>
         </a>
         <a class="fh-map-tile" href="#publications" style="--tile-accent:#2f4c7f; --tile-soft:rgba(47,76,127,.13);">
           <span>Publications</span>
-          <strong>Selected Papers</strong>
-          <p>CVPR, ICCV, SIGGRAPH Asia, AAAI, IJCAI, and related project pages.</p>
+          <strong>Selected Papers (5)</strong>
+          <p>SIGGRAPH Asia 2025, CVPR 2026 &amp; 2024, ICCV 2023, AAAI 2023 (Oral), with project &amp; code links.</p>
         </a>
         <a class="fh-map-tile" href="#news" style="--tile-accent:#b76c35; --tile-soft:rgba(183,108,53,.15);">
           <span>News</span>
           <strong>Public Updates</strong>
-          <p>Media coverage, lab news, conference activity, and public academic records.</p>
+          <p>Media coverage, institutional highlights, conference activity, and public academic records.</p>
         </a>
         <a class="fh-map-tile" href="#milestones" style="--tile-accent:#61734d; --tile-soft:rgba(97,115,77,.14);">
           <span>Milestones</span>
-          <strong>Awards and Timeline</strong>
-          <p>National Scholarship, Ph.D. journey, accepted papers, and research milestones.</p>
+          <strong>Awards &amp; Timeline</strong>
+          <p>RUA flagship system, CVPR 2026, SIGGRAPH Asia 2025, China Patent, and National Scholarship (Top 1%).</p>
         </a>
         <a class="fh-map-tile" href="#skills" style="--tile-accent:#6c4a8f; --tile-soft:rgba(108,74,143,.12);">
           <span>Skills</span>
           <strong>Technical Stack</strong>
-          <p>Perception, multimodal fusion, point cloud video, robot interaction, and research tooling.</p>
+          <p>MLLM/VLA agents, 3D point cloud pretraining, dual-arm &amp; humanoid deployment, ROS, and full-duplex voice.</p>
         </a>
         <a class="fh-map-tile" href="#patents" style="--tile-accent:#8c5a2b; --tile-soft:rgba(140,90,43,.13);">
-          <span>Profiles</span>
-          <strong>Links and Patents</strong>
-          <p>LinkedIn, Scholar, Semantic Scholar, ResearchGate, ORCID, DBLP, ACM DL, and patents.</p>
+          <span>Patents &amp; Education</span>
+          <strong>Patent &amp; Background</strong>
+          <p>First-inventor China Invention Patent CN120412083A, education history, and academic profiles.</p>
         </a>
       </div>
 <div class="personal-notes" aria-label="个人手记" style="margin-top:18px;padding:15px 18px;border:1px solid rgba(34,46,40,.13);border-radius:12px;background:rgba(255,252,246,.8);">
@@ -111,7 +111,7 @@ redirect_from:
         <div>
           <span>ShanghaiTech University</span>
           <strong>Yiteng Xu</strong>
-          <p>SIST Ph.D. Student<br>Shanghai, China</p>
+          <p>4th-Year CS Ph.D. · 4DV Lab<br>Shanghai, China</p>
         </div>
       </div>
       <a class="fh-spotlight" href="https://irc-vitahome.github.io/SymBridge/" target="_blank" rel="noopener">
@@ -131,28 +131,26 @@ redirect_from:
   <div class="fh-marquee" aria-label="Research interests and venues">
     <div class="fh-marquee__inner">
       <div class="fh-marquee__group">
-        <span class="fh-marquee__item">3D Computer Vision</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">Robotics</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
         <span class="fh-marquee__item">Embodied AI</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">LiDAR-Camera Fusion</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">Human Pose &amp; Motion</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">Human-in-the-Loop</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">Robot Use Agents (RUA)</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">Vision-Language-Action (VLA)</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">3D Computer Vision</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">Dual-Arm &amp; Humanoid Robots</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">Human-in-the-Loop HRI</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
+        <span class="fh-marquee__item">LiDAR–Camera Fusion</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
         <span class="fh-marquee__item">Point Cloud Video</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">CVPR · ICCV · ECCV</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">SIGGRAPH Asia</span><span class="fh-marquee__sep" aria-hidden="true">✦</span>
-        <span class="fh-marquee__item">AAAI · IJCAI</span>
+        <span class="fh-marquee__item">SIGGRAPH Asia · CVPR · ICCV · AAAI</span>
       </div>
       <div class="fh-marquee__group" aria-hidden="true">
-        <span class="fh-marquee__item">3D Computer Vision</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">Robotics</span><span class="fh-marquee__sep">✦</span>
         <span class="fh-marquee__item">Embodied AI</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">LiDAR-Camera Fusion</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">Human Pose &amp; Motion</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">Human-in-the-Loop</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">Robot Use Agents (RUA)</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">Vision-Language-Action (VLA)</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">3D Computer Vision</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">Dual-Arm &amp; Humanoid Robots</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">Human-in-the-Loop HRI</span><span class="fh-marquee__sep">✦</span>
+        <span class="fh-marquee__item">LiDAR–Camera Fusion</span><span class="fh-marquee__sep">✦</span>
         <span class="fh-marquee__item">Point Cloud Video</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">CVPR · ICCV · ECCV</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">SIGGRAPH Asia</span><span class="fh-marquee__sep">✦</span>
-        <span class="fh-marquee__item">AAAI · IJCAI</span>
+        <span class="fh-marquee__item">SIGGRAPH Asia · CVPR · ICCV · AAAI</span>
       </div>
     </div>
   </div>
@@ -200,9 +198,9 @@ redirect_from:
 
 <section class="fh-about" aria-label="About me">
   <div class="fh-about__copy" markdown="1">
-I am a fourth-year Ph.D. student at the School of Information Science and Technology, [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/) (expected graduation: June 2028), advised by Prof. Yuexin Ma. Previously, I obtained my B.S. degree in Computer Science from ShanghaiTech University in 2023.
+I am a fourth-year Computer Science Ph.D. candidate in the 4DV Lab at the School of Information Science and Technology, [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/) (5-year combined M.S.–Ph.D., expected June 2028), advised by Prof. Yuexin Ma. I received my B.Eng. in Computer Science and Technology from ShanghaiTech University in 2023 (Shanghai Outstanding Graduate).
 
-My research lies at the intersection of **3D Computer Vision**, **Robotics**, and **Embodied AI**. I focus on enabling intelligent agents—from humanoid robots to mobile dual-arm manipulators—to perceive humans accurately, learn interactively in real-world environments, and provide natural physical assistance. I am currently seeking research and algorithm internship opportunities in **Embodied Foundation Models, Robot Use Agents (RUA), and VLA**.
+My work sits at the intersection of **Embodied AI**, **Robotics**, and **Human-Centric 3D Vision**. I focus on connecting large-scale 3D multimodal perception with closed-loop physical deployment—building humanoid and mobile dual-arm agents that perceive dynamic human motion accurately, communicate naturally in real time, and assist people safely in everyday environments. I have published 4 first/co-first author papers at **SIGGRAPH Asia, CVPR, ICCV, and AAAI (Oral)** plus 1 second-author paper at **CVPR 2026**, received the **National Scholarship (Top 1%)**, and hold China Invention Patent **CN120412083A** as first inventor. I am currently open to research and algorithm internship opportunities in **Embodied Foundation Models, Robot Use Agents (RUA), and VLA**.
   </div>
   <figure class="fh-about__photo">
     <img src="{{ site.author.avatar | relative_url }}" alt="Portrait of Yiteng Xu" loading="lazy">
@@ -228,7 +226,7 @@ My research lies at the intersection of **3D Computer Vision**, **Robotics**, an
       <div class="milestone-card" tabindex="0">
         <div class="milestone-date">Feb 2026</div>
         <h3 class="milestone-title">CVPR 2026 · ReMoGen</h3>
-        <p class="milestone-desc">ReMoGen: Real-time Human Interaction-to-Reaction Generation via Modular Learning from Diverse Data, accepted by CVPR 2026.</p>
+        <p class="milestone-desc">Second Author. Real-time human interaction-to-reaction motion generation via modular learning from diverse data.</p>
         <div class="milestone-tags">
           <span class="chip chip-paper">Publication</span>
           <a class="chip chip-link" href="https://4dvlab.github.io/project_page/remogen/" target="_blank" rel="noopener">Project</a>
@@ -240,12 +238,40 @@ My research lies at the intersection of **3D Computer Vision**, **Robotics**, an
     <div class="milestone" role="listitem">
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
+        <div class="milestone-date">Oct 2025 – Present</div>
+        <h3 class="milestone-title">Flagship Project · Robot Use Agent (RUA)</h3>
+        <p class="milestone-desc">Leading an end-to-end real-robot embodied coaching system on a mobile dual-arm manipulator with active 3-view perception, full-duplex voice, and video-driven motion understanding.</p>
+        <div class="milestone-tags">
+          <span class="chip chip-life">Ongoing Lead</span>
+          <a class="chip chip-link" href="#rua-research-title">Overview</a>
+          <a class="chip chip-link" href="#research-video">Video</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="milestone" role="listitem">
+      <div class="milestone-dot" aria-hidden="true"></div>
+      <div class="milestone-card" tabindex="0">
         <div class="milestone-date">Sep 2025</div>
-        <h3 class="milestone-title">Siggraph Asia 2025</h3>
-        <p class="milestone-desc">SymBridge: A Human-in-the-Loop Cyber-Physical Interactive System for Adaptive Human-Robot Symbiosis.</p>
+        <h3 class="milestone-title">SIGGRAPH Asia 2025 · SymBridge</h3>
+        <p class="milestone-desc">Co-first Author. Human-in-the-loop AR + LiDAR cyber-physical interactive system deployed on a physical LEJU Kuavo humanoid robot at 40 FPS (&lt;0.2 s latency).</p>
         <div class="milestone-tags">
           <span class="chip chip-paper">Publication</span>
-          <a class="chip chip-link" href="https://irc-vitahome.github.io/SymBridge/" target="_blank" rel="noopener">Paper</a>
+          <a class="chip chip-link" href="https://irc-vitahome.github.io/SymBridge/" target="_blank" rel="noopener">Project</a>
+          <a class="chip chip-link" href="https://doi.org/10.1145/3757377.3763915" target="_blank" rel="noopener">DOI</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="milestone" role="listitem">
+      <div class="milestone-dot" aria-hidden="true"></div>
+      <div class="milestone-card" tabindex="0">
+        <div class="milestone-date">Apr 2025</div>
+        <h3 class="milestone-title">China Invention Patent · CN120412083A</h3>
+        <p class="milestone-desc">First Inventor. General-purpose dynamic point cloud understanding model and multi-task collaborative optimization system published by CNIPA.</p>
+        <div class="milestone-tags">
+          <span class="chip chip-award">Patent</span>
+          <a class="chip chip-link" href="#patents">Details</a>
         </div>
       </div>
     </div>
@@ -254,8 +280,8 @@ My research lies at the intersection of **3D Computer Vision**, **Robotics**, an
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
         <div class="milestone-date">Oct 2024</div>
-        <h3 class="milestone-title">National Scholarship 国家奖学金</h3>
-        <p class="milestone-desc">Honored to receive the National Scholarship (Top 1%).</p>
+        <h3 class="milestone-title">National Scholarship (Top 1%)</h3>
+        <p class="milestone-desc">Awarded the Ministry of Education National Scholarship for doctoral research excellence.</p>
         <div class="milestone-tags">
           <span class="chip chip-award">Award</span>
         </div>
@@ -266,8 +292,8 @@ My research lies at the intersection of **3D Computer Vision**, **Robotics**, an
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
         <div class="milestone-date">Feb 2024</div>
-        <h3 class="milestone-title">CVPR 2024</h3>
-        <p class="milestone-desc">UniPVU-Human: A unified framework for human-centric point cloud video understanding accepted by CVPR 2024.</p>
+        <h3 class="milestone-title">CVPR 2024 · UniPVU-Human</h3>
+        <p class="milestone-desc">Sole First Author. Unified self-supervised pretraining framework for dynamic human point cloud videos with million-scale LiDAR human priors.</p>
         <div class="milestone-tags">
           <span class="chip chip-paper">Publication</span>
           <a class="chip chip-link" href="https://openaccess.thecvf.com/content/CVPR2024/html/Xu_A_Unified_Framework_for_Human-centric_Point_Cloud_Video_Understanding_CVPR_2024_paper.html" target="_blank" rel="noopener">Paper</a>
@@ -279,8 +305,8 @@ My research lies at the intersection of **3D Computer Vision**, **Robotics**, an
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
         <div class="milestone-date">Sep 2023</div>
-        <h3 class="milestone-title">Start Ph.D. Journey</h3>
-        <p class="milestone-desc">Started my Ph.D. at ShanghaiTech University.</p>
+        <h3 class="milestone-title">Started Ph.D. at ShanghaiTech</h3>
+        <p class="milestone-desc">Joined the 4DV Lab (School of Information Science and Technology) in the 5-year combined M.S.–Ph.D. program.</p>
         <div class="milestone-tags">
           <span class="chip chip-life">Milestone</span>
         </div>
@@ -291,11 +317,12 @@ My research lies at the intersection of **3D Computer Vision**, **Robotics**, an
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
         <div class="milestone-date">Jul 2023</div>
-        <h3 class="milestone-title">ICCV 2023</h3>
-        <p class="milestone-desc">Human-centric scene understanding and the HuCenLife dataset accepted by ICCV 2023.</p>
+        <h3 class="milestone-title">ICCV 2023 · HuCenLife</h3>
+        <p class="milestone-desc">Co-first Author (1st). Large-scale human-centric 3D scene understanding benchmark with 65K+ human instances and 31K+ interacted objects.</p>
         <div class="milestone-tags">
           <span class="chip chip-paper">Publication</span>
           <a class="chip chip-link" href="https://openaccess.thecvf.com/content/ICCV2023/html/Xu_Human-centric_Scene_Understanding_for_3D_Large-scale_Scenarios_ICCV_2023_paper.html" target="_blank" rel="noopener">Paper</a>
+          <a class="chip chip-link" href="https://github.com/4DVLab/HuCenLife" target="_blank" rel="noopener">Code</a>
         </div>
       </div>
     </div>
@@ -304,25 +331,28 @@ My research lies at the intersection of **3D Computer Vision**, **Robotics**, an
       <div class="milestone-dot" aria-hidden="true"></div>
       <div class="milestone-card" tabindex="0">
         <div class="milestone-date">Dec 2022</div>
-        <h3 class="milestone-title">AAAI 2023 (Oral)</h3>
-        <p class="milestone-desc">Weakly supervised 3D multi-person pose estimation accepted as an Oral at AAAI 2023.</p>
+        <h3 class="milestone-title">AAAI 2023 (Oral) · FusionPose</h3>
+        <p class="milestone-desc">Co-first Author. Weakly supervised 3D multi-person pose estimation from monocular camera and single LiDAR without 3D pose labels.</p>
         <div class="milestone-tags">
           <span class="chip chip-paper">Publication</span>
           <span class="chip chip-oral">Oral</span>
           <a class="chip chip-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/25120" target="_blank" rel="noopener">Paper</a>
+          <a class="chip chip-link" href="https://github.com/4DVLab/FusionPose" target="_blank" rel="noopener">Code</a>
         </div>
       </div>
     </div>
   </div>
 
   <ul class="milestones-list" hidden>
-    <li>Feb 2026 — CVPR 2026: ReMoGen accepted</li>
-    <li>Sep 2025 — Siggraph Asia 2025: SymBridge</li>
-    <li>Oct 2024 — National Scholarship 国家奖学金(Top 1%)</li>
-    <li>Feb 2024 — CVPR 2024: UniPVU-Human accepted</li>
-    <li>Sep 2023 — Started Ph.D. at ShanghaiTech</li>
-    <li>Jul 2023 — ICCV 2023: HuCenLife accepted</li>
-    <li>Dec 2022 — AAAI 2023 Oral: Weakly supervised 3D multi-person pose estimation</li>
+    <li>Feb 2026 — CVPR 2026: ReMoGen accepted (2nd Author)</li>
+    <li>Oct 2025 – Present — Leading Robot Use Agent (RUA) real-robot embodied coaching system</li>
+    <li>Sep 2025 — SIGGRAPH Asia 2025: SymBridge accepted (Co-first Author)</li>
+    <li>Apr 2025 — China Invention Patent CN120412083A published (1st Inventor)</li>
+    <li>Oct 2024 — National Scholarship (Top 1%)</li>
+    <li>Feb 2024 — CVPR 2024: UniPVU-Human accepted (Sole First Author)</li>
+    <li>Sep 2023 — Started Ph.D. in CS at ShanghaiTech University (4DV Lab)</li>
+    <li>Jul 2023 — ICCV 2023: HuCenLife accepted (Co-first Author, 1st)</li>
+    <li>Dec 2022 — AAAI 2023 Oral: FusionPose accepted (Co-first Author)</li>
   </ul>
 </div>
 
@@ -577,7 +607,7 @@ My research lies at the intersection of **3D Computer Vision**, **Robotics**, an
 # 🗞️ News
 
 <div id="news" class="news-section">
-  <p class="news-subtitle">互联网上与我相关的最新动态与报道</p>
+  <p class="news-subtitle">Media coverage, institutional highlights, and public research updates</p>
   <div class="news-grid">
   {% for item in site.data.news %}
     <a class="news-card" href="{{ item.link }}" target="_blank" rel="noopener">
@@ -765,12 +795,12 @@ My research lies at the intersection of **3D Computer Vision**, **Robotics**, an
 
 
 <section class="fh-research-spotlight" aria-labelledby="rua-research-title">
-  <p class="fh-research-spotlight__badge">Ongoing Research · 2025.10 – Present</p>
-  <h2 id="rua-research-title">Embodied Robot Use Agent (RUA) for Open-World Motor-Skill Coaching</h2>
+  <p class="fh-research-spotlight__badge">Ongoing Research · Oct 2025 – Present · Project Lead</p>
+  <h2 id="rua-research-title">Robot Use Agent (RUA): Embodied Coaching System for Open-Scene Physical Skills</h2>
   <div class="fh-research-spotlight__copy" markdown="1">
-**Motivation & Vision:** Existing AI motion coaching remains confined to disembodied screen feedback, while scripted robotic coaching relies heavily on costly motion-capture rigs and manual rules. We explore a real-world **Robot Use Agent (RUA)** paradigm that turns a low-cost, CPU-only dual-arm mobile manipulator into an embodied coach capable of seeing clearly, explaining intuitively, and demonstrating physically.
+**Motivation:** Most AI motion coaching stays behind a flat screen with post-hoc video scoring, while traditional robotic instruction depends heavily on motion-capture rigs and hand-crafted rules. We explore an MLLM-driven **Robot Use Agent (RUA)** that turns a radar-free, low-cost mobile dual-arm platform (AgileX Tracer + dual Piper arms + central DC1 and dual wrist Orbbec cameras) into a physical coach able to look actively, explain clearly, and demonstrate movements in unstructured rooms.
 
-**Core Contribution & Impact:** Moving beyond manual textual rubrics, our system acquires transferable coaching standards directly from raw demonstration videos and closes the physical loop across multi-view active observation, crowded-scene target disambiguation, interruptible full-duplex voice dialogue, and dual-arm physical demonstration. Validated end-to-end on real hardware at ultra-low inference cost, it opens a scalable path toward physical education, home rehabilitation, eldercare, and industrial skill mentoring.
+**Key Capabilities & Impact:** Instead of relying on manually written exercise textbooks, the agent derives transferable motion criteria directly from raw demonstration videos via keyframe extraction and bilateral motion analysis. On physical hardware, it closes the full loop across **multi-person target disambiguation**, **active 3-view dual-arm framing without base movement**, **low-latency full-duplex AEC voice barge-in**, and **local peak-frame crop perception**, running end-to-end at low per-turn inference cost for physical coaching, home rehabilitation, eldercare, and industrial skill training.
   </div>
 </section>
 
@@ -827,9 +857,9 @@ Yumeng Liu, Yaxun Yang, Youzhuo Wang, Xiaofei Wu, Jiamin Wang, **Yichen Yao**, S
 
 Yaoqin Ye, **Yiteng Xu**, Qin Sun, Xinge Zhu, Yujing Sun, Yuexin Ma
 
-The IEEE / CVF Computer Vision and Pattern Recognition Conference (**CVPR**), 2026
+IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**), 2026 · *Second Author* · [Project Page](https://4dvlab.github.io/project_page/remogen/) · [arXiv](https://arxiv.org/abs/2604.01082)
 
-ReMoGen is a modular framework for real-time interaction-to-reaction motion generation, combining a universal motion prior, independently trained Meta-Interaction modules, and frame-wise segment refinement across human-human and human-scene settings.
+A modular framework for real-time human interaction-to-reaction motion generation, combining a universal motion prior, independently trained Meta-Interaction modules, and frame-wise refinement across human–human and human–scene settings.
 </div>
 </div>
 
@@ -840,7 +870,9 @@ ReMoGen is a modular framework for real-time interaction-to-reaction motion gene
 
 Haoran Chen*, **Yiteng Xu\***, Yiming Ren, Yaoqin Ye, Xinran Li, Ning Ding, Yuxuan Wu, Yaoze Liu, Peishan Cong, Ziyi Wang, Bushi Liu, Yuhan Chen, Zhiyang Dou, Xiaokun Leng, Manyi Li†, Yuexin Ma†, Changhe Tu
 
-ACM SIGGRAPH Asia, 2025
+ACM **SIGGRAPH Asia**, 2025 · *Co-first Author* · [Project Page](https://irc-vitahome.github.io/SymBridge/) · [ACM DOI](https://doi.org/10.1145/3757377.3763915)
+
+Integrates PICO4 Ultra AR, Ouster OS1-128 real-time LiDAR mocap, and adaptive interaction policies at 40 FPS (&lt;0.2 s latency), validated across 50 human participants and deployed on a physical LEJU Kuavo humanoid robot.
 </div>
 </div>
 
@@ -859,7 +891,7 @@ ACM SIGGRAPH Asia, 2025
     aria-label="SymBridge demo video"
   >
     <source src="/videos/SymBridge.mp4" type="video/mp4" />
-    您的浏览器不支持视频标签。您可以在此处下载视频：
+    Your browser does not support the video tag. Download the demo here:
     <a href="/videos/SymBridge.mp4">SymBridge.mp4</a>
   </video>
 </div>
@@ -870,9 +902,11 @@ ACM SIGGRAPH Asia, 2025
 
 [A Unified Framework for Human-centric Point Cloud Video Understanding](https://openaccess.thecvf.com/content/CVPR2024/html/Xu_A_Unified_Framework_for_Human-centric_Point_Cloud_Video_Understanding_CVPR_2024_paper.html)
 
-**Yiteng Xu**, Kecheng Ye, Xiao Han, Yiming Ren, Xinge ZHU, Yuexin Ma
+**Yiteng Xu**, Kecheng Ye, Xiao Han, Yiming Ren, Xinge Zhu, Yuexin Ma
 
-The IEEE / CVF Computer Vision and Pattern Recognition Conference (**CVPR**), 2024
+IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**), 2024 · *Sole First Author* · [Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Xu_A_Unified_Framework_for_Human-centric_Point_Cloud_Video_Understanding_CVPR_2024_paper.html)
+
+Introduces UniPVU-Human, a self-supervised point cloud video pretraining framework built on million-scale LiDAR human priors (1M instances / 2.38M frames), setting SOTA on HuCenLife and LIPD with &gt;81% fewer fine-tuning parameters (22.48M).
 </div>
 </div>
 
@@ -883,18 +917,22 @@ The IEEE / CVF Computer Vision and Pattern Recognition Conference (**CVPR**), 20
 
 **Yiteng Xu\***, Peishan Cong\*, Yichen Yao\*, Runnan Chen, Yuenan Hou, Xinge Zhu, Xuming He, Jingyi Yu, Yuexin Ma
 
-In IEEE/CVF International Conference on Computer Vision (**ICCV**), 2023
+IEEE/CVF International Conference on Computer Vision (**ICCV**), 2023 · *Co-first Author (1st)* · [Paper](https://openaccess.thecvf.com/content/ICCV2023/html/Xu_Human-centric_Scene_Understanding_for_3D_Large-scale_Scenarios_ICCV_2023_paper.html) · [Code &amp; Data](https://github.com/4DVLab/HuCenLife)
+
+Presents the HuCenLife large-scale 3D multi-person benchmark (128-beam LiDAR + 6 cameras, 32 daily scenes, 65,265 human instances, 31,303 interacted objects) together with HHOI and ENFI modules for human–object interaction perception.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><a class="paper-box-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/25120" target="_blank" rel="noopener"><div class="badge">AAAI 2023</div><img src='/images/fusionpose.png' alt="sym" width="100%"></a></div>
+<div class='paper-box'><div class='paper-box-image'><a class="paper-box-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/25120" target="_blank" rel="noopener"><div class="badge">AAAI 2023 · Oral</div><img src='/images/fusionpose.png' alt="sym" width="100%"></a></div>
 <div class='paper-box-text' markdown="1">
 
 [Weakly Supervised 3D Multi-person Pose Estimation for Large-scale Scenes based on Monocular Camera and Single LiDAR](https://ojs.aaai.org/index.php/AAAI/article/view/25120)
 
 Peishan Cong\*, **Yiteng Xu\***, Yiming Ren, Juze Zhang, Lan Xu, Jingya Wang, Jingyi Yu, Yuexin Ma
 
-Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
+AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023 · *Co-first Author* · [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/25120) · [Code](https://github.com/4DVLab/FusionPose)
+
+Proposes IPAFusion cross-modal attention and the LiCamPose benchmark for weakly supervised 3D multi-person pose estimation without 3D pose labels, staying robust even under 60% random point-cloud occlusion.
 </div>
 </div>
 
@@ -910,15 +948,12 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
   <div class='paper-box-text'>
     <h3 style="margin: 0 0 .4rem 0;"><a href="http://epub.cnipa.gov.cn/patent/CN120412083A" target="_blank" rel="noopener">General-purpose Dynamic Point Cloud Understanding Model and Multi-task Collaborative Optimization System</a></h3>
     <div class="patent-meta">
-      <div class="pm"><strong>Publication No.</strong><span>CN120412083A</span></div>
-      <!-- <div class="pm"><strong>Application No.</strong><span>2025104473784</span></div> -->
-      <!-- <div class="pm"><strong>Type</strong><span>Invention patent application</span></div> -->
-      <!-- <div class="pm"><strong>Assignee</strong><span>ShanghaiTech University</span></div> -->
-      <!-- <div class="pm"><strong>Inventors</strong><span>Yiteng Xu; Yuexin Ma</span></div> -->
-      <!-- <div class="pm"><strong>IPC</strong><span>G06V40/20; G06V20/64; G06V20/70; G06V10/26; G06V10/44; G06V10/52; G06V10/54; G06V10/80; G06V10/82; G06N3/0455</span></div> -->
+      <div class="pm"><strong>Publication No.</strong><span>CN120412083A (Published Apr 2025)</span></div>
+      <div class="pm"><strong>Inventors</strong><span><strong>Yiteng Xu (1st)</strong>, Yuexin Ma</span></div>
+      <div class="pm"><strong>Type &amp; Assignee</strong><span>China Invention Patent · ShanghaiTech University</span></div>
     </div>
     <p class="patent-abstract">
-      This invention discloses a general-purpose dynamic point cloud understanding model with a multi-task collaborative optimization system featuring a human-knowledge branch and a local-detail branch. It advances multi-level feature fusion for 3D human point clouds, optimizes dynamic temporal sequence modeling, and improves cross-task generalization. Applicable to intelligent surveillance, VR/AR, human–robot interaction, autonomous driving, and sports analytics, providing core algorithms for real-time, precise understanding of human behavior and state.
+      Discloses a general-purpose dynamic point cloud understanding model and multi-task collaborative optimization system combining a human-knowledge branch with a local-detail branch. It strengthens multi-level feature fusion and temporal sequence modeling for 3D human point clouds across human–robot interaction, VR/AR, autonomous driving, and motion analytics.
     </p>
     
   </div>
@@ -1017,46 +1052,46 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
 
   <div class="skills-grid" data-view="gallery">
     <section class="skills-rings" aria-label="Core proficiencies" role="list">
-      <div class="ring" role="listitem" aria-label="Python — Expert" data-percent="95" style="--p: 0">
+      <div class="ring" role="listitem" aria-label="Embodied AI & RUA — Core Focus" data-percent="95" style="--p: 0">
         <div class="ring-arc"></div>
         <div class="ring-core">
-          <span class="ring-label">Python</span>
-          <span class="ring-note">Expert</span>
+          <span class="ring-label">Embodied AI</span>
+          <span class="ring-note">RUA · HRI</span>
         </div>
       </div>
-      <div class="ring" role="listitem" aria-label="PyTorch — Expert" data-percent="92" style="--p: 0">
+      <div class="ring" role="listitem" aria-label="3D Computer Vision — Expert" data-percent="95" style="--p: 0">
+        <div class="ring-arc"></div>
+        <div class="ring-core">
+          <span class="ring-label">3D Vision</span>
+          <span class="ring-note">Point Cloud</span>
+        </div>
+      </div>
+      <div class="ring" role="listitem" aria-label="Python & PyTorch — Expert" data-percent="94" style="--p: 0">
         <div class="ring-arc"></div>
         <div class="ring-core">
           <span class="ring-label">PyTorch</span>
-          <span class="ring-note">Expert</span>
+          <span class="ring-note">Python</span>
         </div>
       </div>
-      <div class="ring" role="listitem" aria-label="3D Computer Vision — Expert" data-percent="93" style="--p: 0">
+      <div class="ring" role="listitem" aria-label="MLLMs & VLA — Advanced" data-percent="90" style="--p: 0">
         <div class="ring-arc"></div>
         <div class="ring-core">
-          <span class="ring-label">3D CV</span>
-          <span class="ring-note">Expert</span>
+          <span class="ring-label">MLLM · VLA</span>
+          <span class="ring-note">Tool-Use</span>
         </div>
       </div>
-      <div class="ring" role="listitem" aria-label="LiDAR–Camera Fusion — Advanced" data-percent="88" style="--p: 0">
+      <div class="ring" role="listitem" aria-label="Real-Robot Systems & ROS — Advanced" data-percent="90" style="--p: 0">
         <div class="ring-arc"></div>
         <div class="ring-core">
-          <span class="ring-label">LiDAR × Cam</span>
-          <span class="ring-note">Advanced</span>
+          <span class="ring-label">Real Robot</span>
+          <span class="ring-note">ROS · Dual-Arm</span>
         </div>
       </div>
-      <div class="ring" role="listitem" aria-label="Linux & DevOps — Advanced" data-percent="90" style="--p: 0">
+      <div class="ring" role="listitem" aria-label="Parametric Human Modeling — Advanced" data-percent="88" style="--p: 0">
         <div class="ring-arc"></div>
         <div class="ring-core">
-          <span class="ring-label">Linux · DevOps</span>
-          <span class="ring-note">Advanced</span>
-        </div>
-      </div>
-      <div class="ring" role="listitem" aria-label="Parametric Human Modeling — Advanced" data-percent="85" style="--p: 0">
-        <div class="ring-arc"></div>
-        <div class="ring-core">
-          <span class="ring-label">SMPL/SMPL-X</span>
-          <span class="ring-note">Advanced</span>
+          <span class="ring-label">SMPL-X</span>
+          <span class="ring-note">Motion · AR</span>
         </div>
       </div>
     </section>
@@ -1065,25 +1100,24 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
       <article class="skill-card" tabindex="0">
         <div class="card-accent"></div>
         <header class="card-head">
-          <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 5h8v6H3zM13 5h8v4h-8zM3 13h8v6H3zM13 11h8v8h-8z" stroke="currentColor" stroke-width="1.5"/></svg>
-          <h4 class="card-title">Programming & Frameworks</h4>
+          <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l3 6 6 .9-4.5 4.2 1.2 6.9L12 17l-5.7 4 1.2-6.9L3 9.9 9 9z" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h4 class="card-title">Embodied AI &amp; Foundation Models</h4>
         </header>
         <div class="card-body">
           <div class="chip-row">
-            <span class="skill-chip chip-hot">Python</span>
-            <span class="skill-chip chip-hot">PyTorch</span>
-            <span class="skill-chip">Bash</span>
-            <span class="skill-chip">NumPy</span>
-            <span class="skill-chip">Pandas</span>
-            <span class="skill-chip">SciPy</span>
-            <span class="skill-chip">Scikit-learn</span>
-            <span class="skill-chip">Matplotlib</span>
+            <span class="skill-chip chip-hot">Robot Use Agent (RUA)</span>
+            <span class="skill-chip chip-hot">Multimodal VLM</span>
+            <span class="skill-chip chip-hot">VLA</span>
+            <span class="skill-chip">Human-in-the-Loop</span>
+            <span class="skill-chip">Motion Generation</span>
+            <span class="skill-chip">SMPL / SMPL-X</span>
+            <span class="skill-chip">Full-Duplex AEC Voice</span>
           </div>
           <div class="card-more" hidden>
             <ul class="mini-list">
-              <li>Algorithm design & model implementation</li>
-              <li>Large-scale data processing & analysis</li>
-              <li>Reproducible training pipelines</li>
+              <li>Closed-loop VLM perception, reasoning &amp; tool-use execution</li>
+              <li>Zero-text video-driven motion understanding &amp; error diagnosis</li>
+              <li>Real-time human–robot interaction &amp; motion retargeting</li>
             </ul>
           </div>
         </div>
@@ -1093,24 +1127,24 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
       <article class="skill-card" tabindex="0">
         <div class="card-accent"></div>
         <header class="card-head">
-          <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l3 6 6 .9-4.5 4.2 1.2 6.9L12 17l-5.7 4 1.2-6.9L3 9.9 9 9z" stroke="currentColor" stroke-width="1.5"/></svg>
-          <h4 class="card-title">Domain & Toolchain</h4>
+          <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 5h8v6H3zM13 5h8v4h-8zM3 13h8v6H3zM13 11h8v8h-8z" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h4 class="card-title">3D Perception &amp; Real-Robot Hardware</h4>
         </header>
         <div class="card-body">
           <div class="chip-row">
             <span class="skill-chip chip-hot">3D Computer Vision</span>
-            <span class="skill-chip">SMPL/SMPL-X</span>
-            <span class="skill-chip">Open3D</span>
-            <span class="skill-chip">PCL</span>
-            <span class="skill-chip">MeshLab</span>
+            <span class="skill-chip chip-hot">Point Cloud Video</span>
             <span class="skill-chip">LiDAR–Camera Fusion</span>
-            <span class="skill-chip">Human Motion</span>
+            <span class="skill-chip">Dual-Arm Mobile Robot</span>
+            <span class="skill-chip">Humanoid (Kuavo / H1)</span>
+            <span class="skill-chip">PICO4 Ultra AR</span>
+            <span class="skill-chip">Orbbec Depth · Ouster 128</span>
           </div>
           <div class="card-more" hidden>
             <ul class="mini-list">
-              <li>Human-centric scene understanding</li>
-              <li>Motion capture, mesh recovery & interaction</li>
-              <li>Multi-human↔Multi-robot interaction modeling</li>
+              <li>AgileX Tracer + dual Piper arms + multi-view active framing</li>
+              <li>Multi-person target disambiguation &amp; bystander filtering</li>
+              <li>Self-supervised 3D pretraining, segmentation &amp; pose estimation</li>
             </ul>
           </div>
         </div>
@@ -1121,24 +1155,24 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
         <div class="card-accent"></div>
         <header class="card-head">
           <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.5"/></svg>
-          <h4 class="card-title">Systems & Methods</h4>
+          <h4 class="card-title">Engineering Stack &amp; Research</h4>
         </header>
         <div class="card-body">
           <div class="chip-row">
+            <span class="skill-chip chip-hot">Python</span>
+            <span class="skill-chip chip-hot">PyTorch</span>
+            <span class="skill-chip">ROS / ROS2</span>
+            <span class="skill-chip">Open3D / PCL / PyTorch3D</span>
             <span class="skill-chip">Linux</span>
-            <span class="skill-chip">Git / GitHub</span>
-            <span class="skill-chip">Slurm</span>
             <span class="skill-chip">Docker</span>
-            <span class="skill-chip">LaTeX</span>
-            <span class="skill-chip">Draw.io</span>
-            <span class="skill-chip">Human-in-the-Loop</span>
-            <span class="skill-chip">Wizard of Oz</span>
+            <span class="skill-chip">Slurm</span>
+            <span class="skill-chip">Git · LaTeX</span>
           </div>
           <div class="card-more" hidden>
             <ul class="mini-list">
-              <li>Cluster scheduling & experiment orchestration</li>
-              <li>High-quality documentation & diagrams</li>
-              <li>Rigorous user study design</li>
+              <li>Reproducible multi-GPU training &amp; real-robot deployment</li>
+              <li>Low-latency WebRTC audio/video streaming &amp; hardware integration</li>
+              <li>Large-scale dataset capture &amp; human user study design</li>
             </ul>
           </div>
         </div>
@@ -1149,22 +1183,22 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
 
   <div class="skills-constellation" hidden aria-live="polite">
     <div class="float-chips">
-      <span class="float-chip fc-1">3D Computer Vision</span>
-      <span class="float-chip fc-2">Robotics</span>
-      <span class="float-chip fc-3">Embodied AI</span>
-      <span class="float-chip fc-4">Human–Robot Interaction</span>
-      <span class="float-chip fc-5">LiDAR · Camera</span>
-      <span class="float-chip fc-6">SMPL / SMPL-X</span>
-      <span class="float-chip fc-7">Open3D</span>
-      <span class="float-chip fc-8">PCL</span>
-      <span class="float-chip fc-9">Docker</span>
-      <span class="float-chip fc-10">Linux</span>
-      <span class="float-chip fc-11">PyTorch</span>
-      <span class="float-chip fc-12">Motion Capture</span>
-      <span class="float-chip fc-13">Generative Models</span>
-      <span class="float-chip fc-14">Point Clouds</span>
-      <span class="float-chip fc-15">Pose Estimation</span>
-      <span class="float-chip fc-16">Human-in-the-Loop</span>
+      <span class="float-chip fc-1">Robot Use Agents (RUA)</span>
+      <span class="float-chip fc-2">Embodied AI</span>
+      <span class="float-chip fc-3">Vision-Language-Action (VLA)</span>
+      <span class="float-chip fc-4">Multimodal LLMs</span>
+      <span class="float-chip fc-5">3D Computer Vision</span>
+      <span class="float-chip fc-6">Human–Robot Interaction</span>
+      <span class="float-chip fc-7">Dual-Arm Manipulation</span>
+      <span class="float-chip fc-8">Humanoid Deployment</span>
+      <span class="float-chip fc-9">Full-Duplex Voice (AEC)</span>
+      <span class="float-chip fc-10">ROS / ROS2</span>
+      <span class="float-chip fc-11">LiDAR–Camera Fusion</span>
+      <span class="float-chip fc-12">Point Cloud Video</span>
+      <span class="float-chip fc-13">SMPL / SMPL-X</span>
+      <span class="float-chip fc-14">PyTorch · Open3D · PCL</span>
+      <span class="float-chip fc-15">Human-in-the-Loop</span>
+      <span class="float-chip fc-16">Active Multi-View Perception</span>
     </div>
   </div>
 </div>
@@ -1648,18 +1682,26 @@ Thirty-Seventh AAAI Conference on Artificial Intelligence (**AAAI**), Oral, 2023
 
 # 📖 Educations {#educations}
 
--   **Ph.D. in Computer Science and Technology** (2023 - Present)
-    -   *ShanghaiTech University, Shanghai, China*
--   **B.S. in Computer Science and Technology** (2019 - 2023)
-    -   *ShanghaiTech University, Shanghai, China*
+-   **Ph.D. Candidate in Computer Science and Technology** (Sep 2023 – Jun 2028, Expected)
+    -   *ShanghaiTech University, Shanghai, China* — 5-year Combined M.S.–Ph.D. Program, School of Information Science and Technology, 4DV Lab (Advised by Prof. Yuexin Ma)
+-   **B.Eng. in Computer Science and Technology** (Sep 2019 – Jun 2023)
+    -   *ShanghaiTech University, Shanghai, China* — School of Information Science and Technology · Shanghai Outstanding Graduate
 
 # 🎯 Skill Points
 
 <div id="skill-points" class="skill-points">
   <div class="sp-chips" role="list" aria-label="Skill Points">
+    <span class="sp-chip" role="listitem">Embodied AI</span>
+    <span class="sp-chip" role="listitem">Robot Use Agents (RUA)</span>
+    <span class="sp-chip" role="listitem">Vision-Language-Action (VLA)</span>
+    <span class="sp-chip" role="listitem">Multimodal Large Language Models</span>
+    <span class="sp-chip" role="listitem">Mobile Dual-Arm Manipulation</span>
+    <span class="sp-chip" role="listitem">Full-Duplex Voice Interaction (WebRTC AEC)</span>
+    <span class="sp-chip" role="listitem">Active Multi-View Perception</span>
+    <span class="sp-chip" role="listitem">Multi-Person Target Disambiguation</span>
+    <span class="sp-chip" role="listitem">ROS / ROS2</span>
     <span class="sp-chip" role="listitem">3D Computer Vision</span>
     <span class="sp-chip" role="listitem">Robotics</span>
-    <span class="sp-chip" role="listitem">Embodied AI</span>
     <span class="sp-chip" role="listitem">Human-Robot Interaction (HRI)</span>
     <span class="sp-chip" role="listitem">3D Perception</span>
     <span class="sp-chip" role="listitem">Human-centric Scene Understanding</span>

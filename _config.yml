@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yiteng Xu"
-description              : ""
+description              : "Yiteng Xu — CS Ph.D. Candidate at ShanghaiTech University (4DV Lab). Researching Embodied AI, Robot Use Agents (RUA), Human–Robot Interaction, and Human-Centric 3D Vision."
 repository               : "yiteng-xu/yiteng-xu.github.io"
 google_scholar_stats_use_cdn : true
 lang                     : en
@@ -44,7 +44,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "yiteng-xu"
   google_plus      :
   keybase          :
   instagram        :
